@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Queens of the Court Volleyball//Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Volleyball: OT Power League
+LOCATION:Tampa\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270119
+SUMMARY:Volleyball: 2027 MLK Volleyball Summit – AAU Grand Prix
+LOCATION:Miami Beach\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Volleyball: Daytona Beach 100
+LOCATION:Daytona Beach\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Volleyball: Nike Boston GJNQ Weekend 1
+LOCATION:Boston\, MA
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-13@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Volleyball: AAU Volleyball Classic
+LOCATION:Orlando\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Volleyball: Asics Florida Volleyball Challenge
+LOCATION:Orlando\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-02@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Volleyball: Northeast GJNQ (NEQ) Weekend 3
+LOCATION:Philadelphia\, PA
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-29@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:Volleyball: LOVB The Grand Championship
+LOCATION:Orlando\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270622
+SUMMARY:Volleyball: USAV Girls Junior National Championship* (if qualifie
+ d)
+LOCATION:Chicago\, IL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

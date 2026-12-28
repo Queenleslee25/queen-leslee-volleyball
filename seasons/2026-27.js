@@ -1,0 +1,127 @@
+/* ============ 2026-27 SEASON ============
+   Change only the words between the 'quote marks'. */
+SEASONS['2026-27'] = {
+  label: '2026–27',
+  team: '12U',
+  scheduleTitle: 'OT 12 O Leslee - 2026-27',
+
+  // Clips. Paste a YouTube link between the marks after video.
+  moments: [
+    { tab: 'Playing with Passion', title: 'Players Playing with Passion',
+      about: 'Little clips from practice and tournaments of our girls giving it everything.',
+      clips: [
+        { name: 'Player name', what: 'The big play goes here', video: '' },
+        { name: 'Player name', what: 'The big play goes here', video: '' },
+        { name: 'Player name', what: 'The big play goes here', video: '' }
+      ] },
+    { tab: 'G.O.A.T. in the Making', title: 'G.O.A.T. in the Making',
+      about: 'Extraordinary highlights from each player.',
+      clips: [
+        { name: 'Player name', what: 'Her best moment goes here', video: '' },
+        { name: 'Player name', what: 'Her best moment goes here', video: '' },
+        { name: 'Player name', what: 'Her best moment goes here', video: '' }
+      ] },
+    { tab: 'G.A.P. - Greatness at Practice', title: 'G.A.P. - Greatness at Practice',
+      about: 'The girls who bring greatness when nobody is keeping score.',
+      clips: [
+        { name: 'Player name', what: 'What she did at practice goes here', video: '' },
+        { name: 'Player name', what: 'What she did at practice goes here', video: '' },
+        { name: 'Player name', what: 'What she did at practice goes here', video: '' }
+      ] }
+  ],
+
+  // Shown near the top of the page. For a photo, put the file name between the marks, like 'photos/week1.jpg'.
+  spotlight: {
+    player: { week: 'DATE TBA', num: '#00', name: 'Player name', photo: '', why: 'What she did well this week, and the extra effort she put in, will go here.' },
+    shoutouts: [
+      { award: 'Extra effort award', name: 'Player name', why: 'Who went above and beyond this week, and how.' },
+      { award: 'Team-first award', name: 'Player name', why: 'Who lifted up her teammates this week.' }
+    ],
+    recap: { event: 'Tournament name', when: 'Dates TBA', text: 'How the weekend went, the best moments and what the girls are proud of will go here.' }
+  },
+
+  roster: [
+    { num: '00', name: 'Player 1', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 2', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 3', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 4', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 5', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 6', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 7', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 8', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 9', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 10', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 11', pos: 'Position TBA', grade: 'TBA' },
+    { num: '00', name: 'Player 12', pos: 'Position TBA', grade: 'TBA' }
+  ],
+
+  // From the Sidelines. Newest week first. Put each point in 'quotes' with a comma between them.
+  updates: [
+    { week: 'This week',
+      accomplished: ['Coming soon'],
+      workingOn: ['Coming soon'],
+      homework: ['Coming soon'],
+      motivation: 'Coming soon',
+      funny: 'Coming soon',
+      note: '' }
+  ],
+
+  gallery: [
+    { video: true, title: 'Game video' },
+    { video: false, title: 'Team photo' },
+    { video: true, title: 'Tournament video' },
+    { video: false, title: 'Practice photo' },
+    { video: false, title: 'Team photo' },
+    { video: true, title: 'Game video' }
+  ],
+
+  // Answers go on the back of each card. note is for her Player of the Week highlight. First names only.
+  players: [
+    { num: '#00', name: 'Player 1', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 2', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 3', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 4', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 5', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 6', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 7', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 8', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 9', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 10', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 11', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+    { num: '#00', name: 'Player 12', pos: 'Position TBA', note: '',
+      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' }
+  ],
+
+  games: [
+    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
+    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
+    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
+    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' }
+  ],
+
+  // start and end run the countdown. Leave them out until the dates are set.
+  // If a date changes, its file in the calendar folder must be updated too.
+  tournaments: [
+    { dates: 'Dec 12', start: '2026-12-12', end: '2026-12-12', name: 'OT Power League', place: 'Tampa, FL' },
+    { dates: 'Jan 16–18', start: '2027-01-16', end: '2027-01-18', name: '2027 MLK Volleyball Summit – AAU Grand Prix', place: 'Miami Beach, FL' },
+    { dates: 'Feb 6–7', start: '2027-02-06', end: '2027-02-07', name: 'Daytona Beach 100', place: 'Daytona Beach, FL' },
+    { dates: 'Feb 19–21', start: '2027-02-19', end: '2027-02-21', name: 'Nike Boston GJNQ Weekend 1', place: 'Boston, MA' },
+    { dates: 'Mar 13–14', start: '2027-03-13', end: '2027-03-14', name: 'AAU Volleyball Classic', place: 'Orlando, FL' },
+    { dates: 'Mar 26–28', start: '2027-03-26', end: '2027-03-28', name: 'Asics Florida Volleyball Challenge', place: 'Orlando, FL' },
+    { dates: 'Apr 2–4', start: '2027-04-02', end: '2027-04-04', name: 'Northeast GJNQ (NEQ) Weekend 3', place: 'Philadelphia, PA' },
+    { dates: 'May 29–31', start: '2027-05-29', end: '2027-05-31', name: 'LOVB The Grand Championship', place: 'Orlando, FL' },
+    { dates: 'June TBD', name: 'AAU Volleyball National Championship', place: 'Orlando, FL' },
+    { dates: 'Jun 18–21', start: '2027-06-18', end: '2027-06-21', name: 'USAV Girls Junior National Championship* (if qualified)', place: 'Chicago, IL' }
+  ]
+};

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Queens of the Court Volleyball//Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-26@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Volleyball: Asics Florida Volleyball Challenge
+LOCATION:Orlando\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

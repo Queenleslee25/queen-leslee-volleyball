@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Queen Leslee Volleyball</title>
-<meta name="description" content="Queen Leslee Volleyball, a girls' volleyball club: roster, weekly updates, gallery and schedule.">
+<title>Queens of the Court Volleyball</title>
+<link rel="icon" href="images/crowned-volleyball-small.webp">
+<meta name="description" content="Queens of the Court Volleyball, a girls' volleyball club: roster, weekly updates, gallery and schedule.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
@@ -16,76 +17,99 @@ a{color:#c4006a}
 button{font:inherit;cursor:pointer}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid #ffd23f;outline-offset:2px;box-shadow:0 0 0 2px #0d1b3e}
-@media (max-width:760px){header{position:static!important}section{scroll-margin-top:0!important}}
+.spot{display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+.spot p{margin:0}
+.potw{display:grid;grid-template-columns:minmax(0,220px) 1fr;background:#0d1b3e;color:#fff;border:8px solid #ff2e93;border-radius:16px;overflow:hidden}
+.pic{display:grid;place-items:center;min-height:280px;background:#18295a;color:#dfe5f5;font-size:14px}
+.pic img{width:100%;height:100%;object-fit:cover}
+.potw>div:last-child{padding:24px;display:flex;flex-direction:column;gap:10px}
+.lab{font-size:13px;font-weight:700;letter-spacing:1.5px}
+.big{font:700 30px/1.1 Oswald,sans-serif;text-transform:uppercase}
+.why{font-size:16px;line-height:1.55}
+.side{display:flex;flex-direction:column;gap:12px}
+.shout{background:#fff;border:1px solid #d9deec;border-radius:12px;padding:16px 20px}
+.recap{flex:1;background:#ffd23f;border-radius:12px;padding:18px 20px}
+.nm{font:600 21px/1.3 Oswald,sans-serif}
+@media (max-width:860px){.spot{grid-template-columns:1fr}}
+@media (max-width:480px){#list-players{grid-template-columns:1fr 1fr!important;gap:10px!important}#list-players>button{padding:5px!important}#list-players>button>div{min-height:300px!important}#list-players>button>div>div:only-child{padding:12px!important}.qa{font-size:13px;gap:7px}.qa b{font-size:12px}.potw{grid-template-columns:1fr}.pic{min-height:220px}}
+.galhead{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:8px}
+.galball{flex:none}
+h2{line-height:1.12!important}
+@media (max-width:760px){.galball{width:104px;height:104px;align-self:flex-start}.galhead{gap:8px}}
+#list-players>button{display:flex}
+#list-players>button>div{width:100%}
+.qa{display:flex;flex-direction:column;gap:9px;font-size:15px;line-height:1.35;color:#fff}
+.qa span{display:block;overflow-wrap:anywhere}
+.qa b{display:block;font-size:13px;color:#ffd23f}
+.side-week{background:#fff;border:1px solid #d9deec;border-radius:12px;padding:18px 20px}
+.side-week p{margin:0}
+.side-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.side-top button{min-height:44px;padding:0;border:0;background:none;color:#c4006a;font-weight:700;text-decoration:underline;white-space:nowrap}
+.side-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:12px}
+.side-notes>div{background:#f5f6fb;border-top:6px solid;border-radius:8px;padding:16px 18px}
+.side-notes h3{margin:0 0 8px;font:600 20px/1.2 Oswald,sans-serif}
+.side-notes ul{margin:0;padding-left:20px;line-height:1.55}
+.side-fun{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.side-fun>div{border-radius:8px;padding:18px 20px}
+.side-fun h3{margin:0 0 6px;font:600 20px/1.2 Oswald,sans-serif}
+.side-fun p{line-height:1.5}
+.motiv{background:#0d1b3e;color:#fff}
+.motiv h3{color:#ffd23f}
+.motiv p{font-size:18px;font-weight:600}
+.funny{background:#ffd23f}
+.side-note{padding-top:14px;line-height:1.6}
+@media (max-width:760px){.side-notes,.side-fun{grid-template-columns:1fr}}
+.mo{background:#0d1b3e;color:#fff;border-radius:16px;padding:24px}
+.motabs{display:flex;flex-wrap:wrap;gap:8px}
+.motabs button{min-height:44px;padding:8px 16px;border:2px solid #ff2e93;border-radius:8px;background:none;color:#fff;font-weight:700}
+.motabs button[aria-pressed=true]{background:#ff2e93;color:#0d1b3e}
+.mo h3{margin:20px 0 2px;font:700 30px/1.15 Oswald,sans-serif;text-transform:uppercase;color:#ffd23f}
+.mo p{margin:0 0 18px;color:#dfe5f5;font-size:16px;line-height:1.5}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.clips button{padding:0;border:0;background:none;color:#fff;text-align:left}
+.clip{position:relative;display:grid;place-content:center;justify-items:center;gap:6px;aspect-ratio:16/10;border:3px solid #ffd23f;border-radius:12px;overflow:hidden;background:#18295a center/cover;margin-bottom:8px;font-size:14px}
+.clips b{display:block;font:600 20px/1.3 Oswald,sans-serif}
+.clips span{font-size:15px;line-height:1.4;color:#dfe5f5}
+#big-kind iframe{width:100%;height:100%;border:0;border-radius:8px}
+#big-kind img{width:100%;height:100%;object-fit:contain}
+.count{max-width:1120px;margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
+#count-num{margin:0;font:700 clamp(44px,8vw,68px)/1 Oswald,sans-serif;text-transform:uppercase}
+.cal{display:block;min-height:36px;padding:8px 0 4px;border:0;background:none;color:#c4006a;font-size:14px;font-weight:700;text-align:left;text-decoration:underline}
+.calbtn{min-height:48px;padding:12px 20px;border:0;border-radius:8px;background:#0d1b3e;color:#fff;font-weight:700}
+#cal{width:min(420px,calc(100vw - 32px));padding:24px;border:0;border-top:6px solid #ff2e93;border-radius:12px;color:#0d1b3e;font:16px/1.5 Inter,system-ui,sans-serif}
+#cal::backdrop{background:#080f24cc}
+#cal h2{margin:0 0 4px;font:600 26px/1.2 Oswald,sans-serif}
+#cal p{margin:0 0 16px;color:#3b4663}
+#cal a,#cal button{display:block;width:100%;margin-top:10px;padding:13px;border:2px solid #0d1b3e;border-radius:8px;background:#fff;color:#0d1b3e;font-weight:700;text-align:center;text-decoration:none}
+#cal a{background:#ffd23f}
+tr.next{background:#fff4c7}
+tr.done td{color:#626b82!important;font-weight:400!important}
+.tag{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:4px;background:#ff2e93;color:#0d1b3e;font-size:12px;font-weight:700}
+@media (max-width:760px){#top svg[role=img]{display:none}#top>div{padding:40px 24px 100px!important}#top>div>div{flex-basis:100%!important}#top>div a{padding:13px 13px!important;font-size:14px}.tag{margin-left:0}header{position:static!important}section{scroll-margin-top:0!important}#schedule table{min-width:0!important;font-size:14px!important}#schedule th,#schedule td{padding:12px 7px!important}#schedule td:first-child{white-space:nowrap}#schedule>div{padding:28px 14px!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<script>
-/* ============ EDIT YOUR TEAM DETAILS HERE ============
-   Change only the words between the 'quote marks'.       */
-const TEAM = '12U';
-
-const ROSTER = [
-  { num: '00', name: 'Player name', pos: 'Setter', grade: 'TBA' },
-  { num: '00', name: 'Player name', pos: 'Outside hitter', grade: 'TBA' },
-  { num: '00', name: 'Player name', pos: 'Libero', grade: 'TBA' },
-  { num: '00', name: 'Player name', pos: 'Middle blocker', grade: 'TBA' },
-  { num: '00', name: 'Player name', pos: 'Opposite', grade: 'TBA' },
-  { num: '00', name: 'Player name', pos: 'Defensive specialist', grade: 'TBA' }
-];
-
-const UPDATES = [
-  { week: 'DATE TBA', title: 'Update coming soon', body: 'Practice times, reminders for parents, game results and shout-outs will go here.' },
-  { week: 'DATE TBA', title: 'Update coming soon', body: 'Practice times, reminders for parents, game results and shout-outs will go here.' },
-  { week: 'DATE TBA', title: 'Update coming soon', body: 'Practice times, reminders for parents, game results and shout-outs will go here.' }
-];
-
-const GALLERY = [
-  { video: true, title: 'Game video' },
-  { video: false, title: 'Team photo' },
-  { video: true, title: 'Tournament video' },
-  { video: false, title: 'Practice photo' },
-  { video: false, title: 'Team photo' },
-  { video: true, title: 'Game video' }
-];
-
-const PLAYERS = [
-  { num: '#00', name: 'Player name', pos: 'Outside hitter', note: 'Her highlight is coming soon.' },
-  { num: '#00', name: 'Player name', pos: 'Setter', note: 'Her highlight is coming soon.' },
-  { num: '#00', name: 'Player name', pos: 'Libero', note: 'Her highlight is coming soon.' },
-  { num: '#00', name: 'Player name', pos: 'Middle blocker', note: 'Her highlight is coming soon.' }
-];
-
-const GAMES = [
-  { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
-  { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
-  { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
-  { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' }
-];
-
-const TOURNAMENTS = [
-  { dates: 'Dates TBA', name: 'Tournament TBA', place: 'Location TBA' },
-  { dates: 'Dates TBA', name: 'Tournament TBA', place: 'Location TBA' },
-  { dates: 'Dates TBA', name: 'Tournament TBA', place: 'Location TBA' }
-];
-/* ============ STOP EDITING HERE ============ */
-</script>
+<!-- Season details live in the seasons folder. Add one line here for each new season. -->
+<script src="seasons/current.js"></script>
+<script src="seasons/2026-27.js"></script>
 
 <div style="font-family: Inter, system-ui, sans-serif; color: #0d1b3e; background: #f5f6fb; min-height: 100vh">
 
 <header style="position: sticky; top: 0; z-index: 10; background: #0d1b3e; color: #ffffff; border-bottom: 4px solid #ff2e93">
 <div style="max-width: 1120px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
 <a href="#top" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none">
-<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M11.1 7.1a16.55 16.55 0 0 1 10.9 4"></path><path d="M12 12a12.6 12.6 0 0 1-8.7 5"></path><path d="M16.8 13.6a16.55 16.55 0 0 1-9 7.5"></path><path d="M20.7 17a12.8 12.8 0 0 0-8.7-5 13.3 13.3 0 0 1 0-10"></path><path d="M6.3 3.8a16.55 16.55 0 0 0 1.9 11.5"></path></svg>
-<span style="font-family: Oswald, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: 1.5px">QUEEN LESLEE <span style="color: #ff2e93">VOLLEYBALL</span></span>
+<img src="images/crowned-volleyball-small.webp" alt="" width="50" height="54" style="object-fit:contain">
+<span style="font-family: Oswald, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: 1.5px">QUEENS OF THE COURT <span style="color: #ff2e93">VOLLEYBALL</span></span>
 </a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 15px; font-weight: 600">
-<a href="#roster" style="color: #ffffff; text-decoration: none; padding: 12px 0">Roster</a>
-<a href="#updates" style="color: #ffffff; text-decoration: none; padding: 12px 0">Weekly updates</a>
-<a href="#gallery" style="color: #ffffff; text-decoration: none; padding: 12px 0">Gallery</a>
-<a href="#players" style="color: #ffffff; text-decoration: none; padding: 12px 0">Player highlights</a>
 <a href="#schedule" style="color: #ffd23f; text-decoration: none; padding: 12px 0">Schedule</a>
+<a href="#gallery" style="color: #ffffff; text-decoration: none; padding: 12px 0">Gallery</a>
+<a href="#spotlight" style="color: #ffffff; text-decoration: none; padding: 12px 0">Spotlight</a>
+<a href="#updates" style="color: #ffffff; text-decoration: none; padding: 12px 0">Sidelines</a>
+<a href="#roster" style="color: #ffffff; text-decoration: none; padding: 12px 0">Roster</a>
+<a href="#players" style="color: #ffffff; text-decoration: none; padding: 12px 0">Players</a>
+<a href="#past" style="color: #ffffff; text-decoration: none; padding: 12px 0">Past seasons</a>
 </nav>
 </div>
 </header>
@@ -101,15 +125,103 @@ const TOURNAMENTS = [
 </svg>
 <div style="position: relative; max-width: 1120px; margin: 0 auto; padding: 80px 24px 104px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
 <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; align-self: flex-start; background: #ff2e93; color: #0d1b3e; font-size: 13px; font-weight: 700; letter-spacing: 2px; padding: 6px 12px; border-radius: 4px">GIRLS' VOLLEYBALL CLUB · 12U</p>
+<p style="margin: 0; align-self: flex-start; background: #ff2e93; color: #0d1b3e; font-size: 13px; font-weight: 700; letter-spacing: 2px; padding: 6px 12px; border-radius: 4px">GIRLS' VOLLEYBALL CLUB · <span data-season="team"></span></p>
 <h1 style="margin: 0; font-family: Oswald, sans-serif; font-size: clamp(40px, 11vw, 60px); line-height: 1.02; font-weight: 700; text-transform: uppercase; max-width: 780px">Everything parents need, <span style="color: #ffd23f">all in one place.</span></h1>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 600px; color: #dfe5f5">Meet the team, read this week's news, watch our girls in action and check game dates.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
 <a href="#schedule" style="background: #ffd23f; color: #0d1b3e; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 8px">View our schedule</a>
-<a href="#updates" style="border: 2px solid #ff2e93; color: #ffffff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 8px">This week's update</a>
+<a href="#updates" style="border: 2px solid #ff2e93; color: #ffffff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 8px">From the Sidelines</a>
 </div>
 </div>
-<svg width="260" height="260" viewBox="0 0 240 240" role="img" aria-label="Queen Leslee Volleyball crest" style="flex: 0 0 auto; max-width: 100%"><circle cx="120" cy="120" r="114" fill="#0d1b3e" stroke="#ff2e93" stroke-width="8"></circle><circle cx="120" cy="120" r="100" fill="none" stroke="#ffd23f" stroke-width="3"></circle><g transform="translate(72 50) scale(4)" fill="none" stroke="#ffd23f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#18295a"></circle><path d="M11.1 7.1a16.55 16.55 0 0 1 10.9 4"></path><path d="M12 12a12.6 12.6 0 0 1-8.7 5"></path><path d="M16.8 13.6a16.55 16.55 0 0 1-9 7.5"></path><path d="M20.7 17a12.8 12.8 0 0 0-8.7-5 13.3 13.3 0 0 1 0-10"></path><path d="M6.3 3.8a16.55 16.55 0 0 0 1.9 11.5"></path></g><text x="120" y="180" text-anchor="middle" font-family="Oswald, sans-serif" font-size="22" font-weight="700" letter-spacing="2" fill="#ffffff">QUEEN LESLEE</text><text x="120" y="202" text-anchor="middle" font-family="Oswald, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#ff2e93">VOLLEYBALL</text></svg>
+<svg width="320" height="320" viewBox="0 0 260 260" role="img" aria-label="Queens of the Court Volleyball logo" style="flex: 0 0 auto; max-width: 100%"><circle cx="130" cy="126" r="110" fill="#0d1b3e" stroke="#ff2e93" stroke-width="8"/><circle cx="130" cy="126" r="99" fill="none" stroke="#ffd23f" stroke-width="2.5"/><image href="images/crowned-volleyball.webp" x="57" y="6" width="150" height="178"/>
+<g stroke="#0d1b3e" stroke-width="2" stroke-linejoin="round"><path d="M34 178L4 164L14 184L2 204L42 214Z" fill="#d99a12"/><path d="M226 178L256 164L246 184L258 204L218 214Z" fill="#d99a12"/><path d="M34 178L42 214L22 196Z" fill="#7a5205"/><path d="M226 178L218 214L238 196Z" fill="#7a5205"/><path d="M22 160Q130 206 238 160L238 196Q130 242 22 196Z" fill="#ffd23f"/></g>
+<path id="ribbon" d="M22 185Q130 231 238 185" fill="none"/><text font-family="Oswald, sans-serif" font-weight="700" font-size="21.5" letter-spacing="1" fill="#0d1b3e" text-anchor="middle"><textPath href="#ribbon" startOffset="50%">QUEENS OF THE COURT</textPath></text>
+<path d="M88 226Q130 238 172 226L172 246Q130 258 88 246Z" fill="#ff2e93" stroke="#0d1b3e" stroke-width="2"/><path id="ribbon2" d="M88 241Q130 253 172 241" fill="none"/><text font-family="Oswald, sans-serif" font-weight="700" font-size="13" letter-spacing="1.6" fill="#0d1b3e" text-anchor="middle"><textPath href="#ribbon2" startOffset="50%">VOLLEYBALL</textPath></text></svg>
+</div>
+</section>
+
+<section id="countdown" hidden aria-label="Next tournament countdown" style="background: #ffd23f; color: #0d1b3e">
+<div class="count">
+<p id="count-num"></p>
+<div style="flex: 1 1 260px"><p style="margin: 0 0 2px; font-size: 13px; font-weight: 700; letter-spacing: 2px"><span id="count-label">NEXT TOURNAMENT</span></p>
+<p id="count-name" style="margin: 0; font-family: Oswald, sans-serif; font-size: 26px; line-height: 1.2; font-weight: 600"></p>
+<p id="count-when" style="margin: 4px 0 0; font-size: 16px; font-weight: 500"></p></div>
+<button type="button" class="calbtn" id="count-cal" data-do="calendar">Add to calendar</button>
+</div></section>
+
+<section id="archive-top" hidden style="background: #0d1b3e; color: #ffffff">
+<div style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 40px">
+<a href="./" style="display: inline-block; padding: 10px 0; color: #ffd23f; font-weight: 700">← Back to the current season</a>
+<h1 style="margin: 12px 0 8px; font-family: Oswald, sans-serif; font-size: clamp(40px, 11vw, 60px); line-height: 1.05; text-transform: uppercase"><span data-season="label"></span> season</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #dfe5f5">The players, tournaments, photos and videos from our <span data-season="team"></span> team.</p>
+</div></section>
+
+
+
+<section id="spotlight" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 16px; scroll-margin-top: 80px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">CELEBRATING OUR GIRLS</p>
+<h2 style="margin: 0 0 20px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Team spotlight</h2>
+<div class="spot" id="list-spotlight"></div>
+</section>
+
+<section id="moments" style="max-width: 1120px; margin: 0 auto; padding: 8px 24px 24px; scroll-margin-top: 80px">
+<div class="mo">
+<div id="list-motabs" class="motabs" role="group" aria-label="Choose highlights"></div>
+<h3 id="mo-title"></h3><p id="mo-text"></p>
+<div id="list-clips" class="clips"></div>
+</div>
+</section>
+
+<section id="schedule" style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 72px; scroll-margin-top: 80px">
+<div style="background: #0d1b3e; color: #ffffff; border-radius: 20px; padding: 36px 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div>
+<p style="margin: 0 0 4px; font-size: 18px; font-weight: 700; letter-spacing: 1px; color: #ff2e93"><span data-season="schedule"></span></p>
+<h2 style="margin: 0; font-family: Oswald, sans-serif; font-size: 52px; line-height: 1; text-transform: uppercase; color: #ffd23f">Schedule</h2>
+</div>
+<div role="group" aria-label="Schedule view" style="display: flex; gap: 8px" id="list-tabs">
+</div>
+</div>
+<div id="view-games">
+<div style="overflow-x: auto; background: #ffffff; border-radius: 12px">
+<table style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; color: #0d1b3e">
+<thead><tr style="text-align: left; background: #ffd23f"><th style="padding: 14px 20px">Date and time</th><th style="padding: 14px 20px">Opponent</th><th style="padding: 14px 20px">Location</th></tr></thead>
+<tbody id="list-games">
+</tbody>
+</table>
+</div>
+</div>
+<div id="view-tourneys" hidden>
+<div style="overflow-x: auto; background: #ffffff; border-radius: 12px">
+<table style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; color: #0d1b3e">
+<thead><tr style="text-align: left; background: #ffd23f"><th style="padding: 14px 20px">Dates</th><th style="padding: 14px 20px">Tournament</th><th style="padding: 14px 20px">Location</th></tr></thead>
+<tbody id="list-tourneys">
+</tbody>
+</table>
+</div>
+<button type="button" id="cal-all" class="calbtn" data-do="calendar" data-i="-1" style="margin-top: 18px; background: #ffd23f; color: #0d1b3e">Add the whole season to my calendar</button>
+</div>
+</div>
+</section>
+
+<section id="gallery" style="background: #0d1b3e; color: #ffffff; scroll-margin-top: 80px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px">
+<div class="galhead"><div>
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #ff2e93">PHOTOS AND VIDEOS · <span data-season="label"></span></p>
+<h2 style="margin: 0 0 8px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Team gallery</h2>
+<p style="margin: 0 0 24px; font-size: 16px; color: #dfe5f5">Tap a photo or video to see it bigger. Videos will play from the team's YouTube channel.</p>
+</div>
+<img src="images/crowned-volleyball.webp" alt="" width="190" height="205" class="galball" style="object-fit:contain"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px" id="list-gallery">
+</div>
+</div>
+</section>
+
+<section id="updates" style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 56px; scroll-margin-top: 80px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">THIS WEEK'S NOTES FROM COACH LESLEE</p>
+<h2 style="margin: 0 0 8px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">From the Sidelines</h2>
+<p style="margin: 0 0 22px; font-size: 16px; color: #3b4663">What we accomplished, what we're working on, homework for the girls, and a little fun.</p>
+<div style="display: flex; flex-direction: column; gap: 14px" id="list-updates">
 </div>
 </section>
 
@@ -133,68 +245,31 @@ const TOURNAMENTS = [
 </div>
 </section>
 
-<section id="updates" style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 56px; scroll-margin-top: 80px">
-<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">FROM THE COACH</p>
-<h2 style="margin: 0 0 20px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Weekly updates</h2>
-<div style="display: flex; flex-direction: column; gap: 14px" id="list-updates">
-</div>
-</section>
-
-<section id="gallery" style="background: #0d1b3e; color: #ffffff; scroll-margin-top: 80px">
-<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px">
-<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #ff2e93">PHOTOS AND VIDEOS</p>
-<h2 style="margin: 0 0 8px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Team gallery</h2>
-<p style="margin: 0 0 24px; font-size: 16px; color: #dfe5f5">Tap a photo or video to see it bigger. Videos will play from the club's YouTube channel.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px" id="list-gallery">
-</div>
-</div>
-</section>
-
 <section id="players" style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 24px; scroll-margin-top: 80px">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">PLAYER CARDS</p>
 <h2 style="margin: 0 0 8px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Player highlights</h2>
-<p style="margin: 0 0 24px; font-size: 16px; color: #3b4663">Tap a card to flip it and read her highlight.</p>
+<p style="margin: 0 0 24px; font-size: 16px; color: #3b4663">Tap a card to flip it and meet the player.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px" id="list-players">
 </div>
 </section>
 
-<section id="schedule" style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 72px; scroll-margin-top: 80px">
-<div style="background: #0d1b3e; color: #ffffff; border-radius: 20px; padding: 36px 28px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
-<div>
-<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #ff2e93">12U SEASON</p>
-<h2 style="margin: 0; font-family: Oswald, sans-serif; font-size: 52px; line-height: 1; text-transform: uppercase; color: #ffd23f">Schedule</h2>
-</div>
-<div role="group" aria-label="Schedule view" style="display: flex; gap: 8px" id="list-tabs">
-</div>
-</div>
-<div id="view-games">
-<div style="overflow-x: auto; background: #ffffff; border-radius: 12px">
-<table style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; color: #0d1b3e">
-<thead><tr style="text-align: left; background: #ffd23f"><th style="padding: 14px 20px">Date and time</th><th style="padding: 14px 20px">Opponent</th><th style="padding: 14px 20px">Location</th></tr></thead>
-<tbody id="list-games">
-</tbody>
-</table>
-</div>
-</div>
-<div id="view-tourneys" hidden>
-<div style="overflow-x: auto; background: #ffffff; border-radius: 12px">
-<table style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; color: #0d1b3e">
-<thead><tr style="text-align: left; background: #ffd23f"><th style="padding: 14px 20px">Dates</th><th style="padding: 14px 20px">Tournament</th><th style="padding: 14px 20px">Location</th></tr></thead>
-<tbody id="list-tourneys">
-</tbody>
-</table>
-</div>
-</div>
-</div>
+<section id="past" style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 72px; scroll-margin-top: 80px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">SEASON BY SEASON</p>
+<h2 style="margin: 0 0 8px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Past seasons</h2>
+<p id="past-note" style="margin: 0 0 24px; font-size: 16px; color: #3b4663"></p>
+<div id="list-past" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"></div>
 </section>
 
 <footer style="background: #0d1b3e; color: #dfe5f5; border-top: 6px solid #ffd23f">
 <div style="max-width: 1120px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px">
-<span style="display: flex; align-items: center; gap: 10px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M11.1 7.1a16.55 16.55 0 0 1 10.9 4"></path><path d="M12 12a12.6 12.6 0 0 1-8.7 5"></path><path d="M16.8 13.6a16.55 16.55 0 0 1-9 7.5"></path><path d="M20.7 17a12.8 12.8 0 0 0-8.7-5 13.3 13.3 0 0 1 0-10"></path><path d="M6.3 3.8a16.55 16.55 0 0 0 1.9 11.5"></path></svg>© 2027 Queen Leslee Volleyball · Girls' volleyball club</span>
+<span style="display: flex; align-items: center; gap: 10px"><img src="images/crowned-volleyball-small.webp" alt="" width="38" height="41" style="object-fit:contain">© 2027 Queens of the Court Volleyball · Girls' volleyball club</span>
 <span>Watch more on our YouTube channel (link coming soon)</span>
 </div>
 </footer>
+
+<dialog id="cal" aria-labelledby="cal-name"><h2 id="cal-name"></h2><p id="cal-info"></p>
+<a id="cal-file">iPhone, Mac or Outlook</a><a id="cal-google" target="_blank" rel="noopener">Google Calendar</a>
+<button type="button" data-do="calClose">Cancel</button></dialog>
 
 <div id="viewer" hidden>
 <div role="dialog" aria-modal="true" aria-label="Gallery item" style="position: fixed; inset: 0; z-index: 20; background: rgba(8, 15, 36, 0.9); display: flex; align-items: center; justify-content: center; padding: 24px">
@@ -216,8 +291,35 @@ const TOURNAMENTS = [
 
 <script>
 const $ = id => document.getElementById(id);
+const wanted = new URLSearchParams(location.search).get('season');
+const seasonId = Object.hasOwn(SEASONS, wanted) ? wanted : CURRENT_SEASON;
+const isPast = seasonId !== CURRENT_SEASON;
+const { label: LABEL, team: TEAM, spotlight: SPOTLIGHT, roster: ROSTER, updates: UPDATES, gallery: GALLERY, players: PLAYERS, games: GAMES, tournaments: TOURNAMENTS } = SEASONS[seasonId];
+document.querySelectorAll('[data-season]').forEach(e => { e.textContent = { team: TEAM, label: LABEL, schedule: SEASONS[seasonId].scheduleTitle }[e.dataset.season]; });
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// Countdown: whole days, counted from the visitor's own date.
+const dayNumber = (y, m, d) => Date.UTC(y, m - 1, d) / 864e5;
+const parseDay = t => dayNumber(...t.split('-').map(Number));
+const now = new Date(), today = dayNumber(now.getFullYear(), now.getMonth() + 1, now.getDate());
+const next = isPast ? undefined : TOURNAMENTS.filter(t => t.start && parseDay(t.end) >= today).sort((a, b) => parseDay(a.start) - parseDay(b.start))[0];
+const daysLeft = next ? parseDay(next.start) - today : null;
+const tourneys = TOURNAMENTS.map(t => ({ ...t, live: daysLeft <= 0, canAdd: !isPast && !!t.start && parseDay(t.end) >= today, state: t === next ? 'next' : !isPast && t.end && parseDay(t.end) < today ? 'done' : '' }));
+if (next) {
+  document.getElementById('count-num').textContent = daysLeft > 1 ? daysLeft + ' days to go' : daysLeft === 1 ? 'Tomorrow' : 'Game day!';
+  if (daysLeft <= 0) document.getElementById('count-label').textContent = 'HAPPENING NOW';
+  document.getElementById('count-name').textContent = next.name;
+  document.getElementById('count-when').textContent = next.dates + ' · ' + next.place;
+  document.getElementById('count-cal').dataset.i = TOURNAMENTS.indexOf(next);
+  document.getElementById('countdown').hidden = false;
+}
+const ytId = u => (String(u || '').match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/|live\/)([\w-]{11})/) || [])[1];
+const play = '<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>';
 const templates = {
+motabs: (m, i) => `<button type="button" data-do="moment" data-i="${i}" aria-pressed="${moment === i}">${esc(m.tab)}</button>`,
+clips: (c, i) => `<button type="button" data-do="clip" data-i="${i}"><div class="clip"${ytId(c.video) ? ` style="background-image:url(https://i.ytimg.com/vi/${ytId(c.video)}/hqdefault.jpg)"` : ''}>${play}${ytId(c.video) ? '' : 'Clip coming soon'}</div><b>${esc(c.name)}</b><span>${esc(c.what)}</span></button>`,
+spotlight: s => `<div class="potw"><div class="pic">${s.player.photo ? `<img src="${esc(s.player.photo)}" alt="${esc(s.player.name)}">` : 'Player photo'}</div><div><p class="lab" style="color:#ffd23f">PLAYER OF THE WEEK</p><p class="big">${esc(s.player.name)} ${esc(s.player.num)}</p><p class="why" style="color:#dfe5f5">${esc(s.player.why)}</p><p style="margin-top:auto;font-size:13px;color:#ff7fbe">${esc(s.player.week)}</p></div></div>
+<div class="side">${s.shoutouts.map(x => `<div class="shout"><p class="lab" style="color:#c4006a">${esc(x.award).toUpperCase()}</p><p class="nm">${esc(x.name)}</p><p class="why">${esc(x.why)}</p></div>`).join('')}<div class="recap"><p class="lab">TOURNAMENT RECAP</p><p class="nm">${esc(s.recap.event)}</p><p style="font-size:14px;margin:2px 0 6px">${esc(s.recap.when)}</p><p class="why">${esc(s.recap.text)}</p></div></div>`,
+past: (p, i) => `<a href="?season=${esc(p.id)}" style="display: flex; flex-direction: column; gap: 6px; background: #0d1b3e; color: #ffffff; text-decoration: none; border-radius: 12px; border-top: 6px solid #ff2e93; padding: 22px"><span style="font-family: Oswald, sans-serif; font-size: 30px; color: #ffd23f">${esc(p.label)}</span><span>${esc(p.team)} · ${p.tournaments.length} tournaments</span><span style="font-weight: 700; text-decoration: underline">See the team, photos, videos and schedule</span></a>`,
 roster: (r, i) => `<tr style="border-top: 1px solid #d9deec">
 <td style="padding: 14px 20px; font-family: Oswald, sans-serif; font-size: 18px; color: #c4006a">${esc(r.num)}</td>
 <td style="padding: 14px 20px; font-weight: 600">${esc(r.name)}</td>
@@ -225,16 +327,7 @@ roster: (r, i) => `<tr style="border-top: 1px solid #d9deec">
 <td style="padding: 14px 20px">${esc(r.team)}</td>
 <td style="padding: 14px 20px">${esc(r.grade)}</td>
 </tr>`,
-updates: (u, i) => `<div style="background: #ffffff; border: 1px solid #d9deec; border-radius: 12px; padding: 20px; display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
-<div style="flex: 0 0 auto; background: #0d1b3e; color: #ffd23f; border-radius: 8px; padding: 10px 14px; font-family: Oswald, sans-serif; font-size: 15px; letter-spacing: 1px; text-align: center; line-height: 1.2">${esc(u.week)}</div>
-<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-family: Oswald, sans-serif; font-size: 22px">${esc(u.title)}</p>
-${u.open?`
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3b4663">${esc(u.body)}</p>
-`:""}
-<button type="button" data-do="toggle" data-i="${i}" aria-expanded="${esc(u.expanded)}" style="align-self: flex-start; min-height: 44px; padding: 0; border: 0; background: transparent; color: #c4006a; font-weight: 700; text-decoration: underline">${esc(u.label)}</button>
-</div>
-</div>`,
+updates: (u, i) => `<article class="side-week"><div class="side-top"><p class="nm">${esc(u.week)}</p><button type="button" data-do="toggle" data-i="${i}" aria-expanded="${esc(u.expanded)}">${esc(u.label)}</button></div>${u.open ? `<div class="side-notes">${[['What we accomplished', u.accomplished, '#ffd23f'], ["What we're working on", u.workingOn, '#ff2e93'], ['Homework for the girls', u.homework, '#0d1b3e']].map(([t, list, c]) => `<div style="border-top-color:${c}"><h3>${t}</h3><ul>${list.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><div class="side-fun"><div class="motiv"><h3>Weekly motivation</h3><p>${esc(u.motivation)}</p></div><div class="funny"><h3>Funny moment of the week</h3><p>${esc(u.funny)}</p></div></div>${u.note ? `<p class="side-note">${esc(u.note)}</p>` : ''}` : ''}</article>`,
 gallery: (g, i) => `<button type="button" data-do="open" data-i="${i}" style="padding: 0; border: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 8px; color: #ffffff">
 <div style="width: 100%; aspect-ratio: 16 / 10; border-radius: 12px; border: 3px solid ${esc(g.ring)}; box-sizing: border-box; background: #18295a; color: #ffffff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 14px">
 ${g.isVideo?`
@@ -245,7 +338,7 @@ ${g.isVideo?`
 <span style="font-weight: 600; font-size: 15px">${esc(g.title)}</span>
 </button>`,
 players: (p, i) => `<button type="button" data-do="flip" data-i="${i}" aria-pressed="${esc(p.pressed)}" aria-label="${esc(p.aria)}" style="padding: 8px; border: 0; border-radius: 16px; background: #ff2e93; text-align: left; color: #ffffff">
-<div style="background: #0d1b3e; border-radius: 10px; overflow: hidden; height: 340px; display: flex; flex-direction: column">
+<div style="background: #0d1b3e; border-radius: 10px; overflow: hidden; min-height: 360px; display: flex; flex-direction: column">
 ${p.front?`
 <div style="position: relative; flex: 1 1 auto; background: #18295a; display: flex; align-items: center; justify-content: center; color: #dfe5f5; font-size: 14px">
 Player photo
@@ -253,14 +346,14 @@ Player photo
 </div>
 <div style="padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; border-top: 4px solid #ffd23f">
 <span style="font-family: Oswald, sans-serif; font-size: 20px; text-transform: uppercase">${esc(p.name)}</span>
-<span style="font-size: 13px; color: #dfe5f5">${esc(p.pos)} · ${esc(p.team)}</span>
+<span style="font-size: 13px; color: #dfe5f5">${esc(p.pos)}</span>
 </div>
 `:""}
 ${p.back?`
 <div style="flex: 1 1 auto; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #ffd23f">PLAYER HIGHLIGHT</span>
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #ffd23f">MEET THE PLAYER</span>
 <span style="font-family: Oswald, sans-serif; font-size: 22px; text-transform: uppercase">${esc(p.name)} ${esc(p.num)}</span>
-<span style="font-size: 15px; line-height: 1.55; color: #dfe5f5">${esc(p.note)}</span>
+${p.note ? `<span style="font-size: 14px; line-height: 1.4; color: #dfe5f5">${esc(p.note)}</span>` : ''}<span class="qa">${[['Favorite dessert', p.dessert], ['Hidden talent', p.talent], ["I don't leave home without my\u2026", p.neverWithout], ['Early bird or night owl?', p.birdOrOwl]].map(([k, v]) => `<span><b>${k}</b>${esc(v || 'Coming soon')}</span>`).join('')}</span>
 <span style="margin-top: auto; font-size: 13px; color: #ff7fbe">Tap to flip back</span>
 </div>
 `:""}
@@ -268,35 +361,70 @@ ${p.back?`
 </button>`,
 tabs: (b, i) => `<button type="button" data-do="pick" data-i="${i}" aria-pressed="${esc(b.pressed)}" style="min-height: 44px; padding: 0 18px; border-radius: 8px; border: 2px solid #ff2e93; background: ${esc(b.bg)}; color: ${esc(b.fg)}; font-weight: 700">${esc(b.label)}</button>`,
 games: (m, i) => `<tr style="border-top: 1px solid #d9deec"><td style="padding: 14px 20px; font-weight: 700; color: #c4006a">${esc(m.date)}</td><td style="padding: 14px 20px; font-weight: 600">${esc(m.opp)}</td><td style="padding: 14px 20px">${esc(m.place)}</td></tr>`,
-tourneys: (x, i) => `<tr style="border-top: 1px solid #d9deec"><td style="padding: 14px 20px; font-weight: 700; color: #c4006a">${esc(x.dates)}</td><td style="padding: 14px 20px; font-weight: 600">${esc(x.name)}</td><td style="padding: 14px 20px">${esc(x.place)}</td></tr>`
+tourneys: (x, i) => `<tr class="${x.state}" style="border-top: 1px solid #d9deec"><td style="padding: 14px 20px; font-weight: 700; color: #c4006a">${esc(x.dates)}</td><td style="padding: 14px 20px; font-weight: 600">${esc(x.name)}${x.state === "next" ? `<span class="tag">${x.live ? "NOW" : "NEXT"}</span>` : ""}${x.canAdd ? `<button type="button" class="cal" data-do="calendar" data-i="${i}" aria-label="Add ${esc(x.name)} to calendar">+ Add to calendar</button>` : ""}</td><td style="padding: 14px 20px">${esc(x.place)}</td></tr>`
 };
-let openUpdate = 0, tab = 'games', big = null, lastFocus = null;
+const MOMENTS = SEASONS[seasonId].moments || [];
+let moment = 0, viewList = [];
+let openUpdate = 0, tab = 'tourneys', big = null, lastFocus = null;
 const flipped = {};
 const draw = (name, rows) => { $('list-' + name).innerHTML = rows.map(templates[name]).join(''); };
-const gallery = GALLERY.map(g => ({ isVideo: g.video, title: g.title, kind: g.video ? 'Video coming soon' : 'Photo coming soon', ring: g.video ? '#ffd23f' : '#ff2e93' }));
+const gallery = GALLERY.map(g => ({ isVideo: !!g.video, video: g.video, photo: g.photo, title: g.title, kind: g.video ? 'Video coming soon' : 'Photo coming soon', ring: g.video ? '#ffd23f' : '#ff2e93' }));
 const render = {
-  updates: () => draw('updates', UPDATES.map((u, i) => ({ ...u, open: openUpdate === i, expanded: openUpdate === i, label: openUpdate === i ? 'Show less' : 'Read more' }))),
+  updates: () => draw('updates', UPDATES.map((u, i) => ({ ...u, open: openUpdate === i, expanded: openUpdate === i, label: openUpdate === i ? 'Close' : 'Open' }))),
   players: () => draw('players', PLAYERS.map((p, i) => ({ ...p, team: TEAM, front: !flipped[i], back: !!flipped[i], pressed: !!flipped[i],
-    aria: p.name + (flipped[i] ? ', showing highlight. Tap to flip back.' : '. Tap to read her highlight.') }))),
+    aria: p.name + (flipped[i] ? ', meet the player. Tap to flip back.' : '. Tap to meet the player.') }))),
   tabs: () => {
-    draw('tabs', [['games', 'Upcoming games'], ['tourneys', 'Tournaments']].map(([id, label]) => ({ label, pressed: tab === id, bg: tab === id ? '#ff2e93' : 'transparent', fg: tab === id ? '#0d1b3e' : '#ffffff' })));
+    draw('tabs', [['tourneys', 'Tournaments'], ['games', 'Upcoming games']].map(([id, label]) => ({ label, pressed: tab === id, bg: tab === id ? '#ff2e93' : 'transparent', fg: tab === id ? '#0d1b3e' : '#ffffff' })));
     $('view-games').hidden = tab !== 'games'; $('view-tourneys').hidden = tab !== 'tourneys';
   }
 };
-const showBig = i => { big = (i + gallery.length) % gallery.length; $('big-kind').textContent = gallery[big].kind; $('big-kind').style.borderColor = gallery[big].ring; $('big-title').textContent = gallery[big].title; $('viewer').hidden = false; };
-const closeBig = () => { $('viewer').hidden = true; if (lastFocus) lastFocus.focus(); };
+const showBig = i => {
+  big = (i + viewList.length) % viewList.length;
+  const v = viewList[big], id = ytId(v.video), box = $('big-kind');
+  box.innerHTML = id ? `<iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : v.photo ? `<img src="${esc(v.photo)}" alt="${esc(v.title)}">` : esc(v.kind);
+  box.style.borderColor = v.ring || '#ffd23f'; $('big-title').textContent = v.title; $('viewer').hidden = false;
+};
+const openView = (list, i, b) => { viewList = list; lastFocus = b; showBig(i); document.querySelector('[data-do="closeG"]').focus(); };
+const closeBig = () => { $('viewer').hidden = true; $('big-kind').innerHTML = ''; if (lastFocus) lastFocus.focus(); };
+const drawMoments = () => { const m = MOMENTS[moment]; draw('motabs', MOMENTS); $('mo-title').textContent = m.title; $('mo-text').textContent = m.about; draw('clips', m.clips); };
 const refresh = (name, i) => { render[name](); const b = $('list-' + name).querySelector('[data-i="' + i + '"]'); if (b) b.focus({ preventScroll: true }); };
+const openCalendar = i => {
+  const t = TOURNAMENTS[i];
+  $('cal-name').textContent = t ? t.name : LABEL + ' season';
+  $('cal-info').textContent = t ? t.dates + ' · ' + t.place : 'Adds every tournament with a set date. Google Calendar on Android: add tournaments one at a time instead.';
+  $('cal-file').href = 'calendar/' + (t ? t.start : seasonId) + '.ics';
+  $('cal-google').hidden = !t;
+  if (t) {
+    const end = new Date((parseDay(t.end) + 1) * 864e5).toISOString().slice(0, 10);
+    $('cal-google').href = 'https://calendar.google.com/calendar/render?' + new URLSearchParams({ action: 'TEMPLATE', text: 'Volleyball: ' + t.name, dates: (t.start + '/' + end).replaceAll('-', ''), location: t.place, details: 'https://queensofthecourtvolleyball.com' });
+  }
+  $('cal').showModal();
+};
+$('cal-all').hidden = isPast || !tourneys.some(t => t.canAdd);
 const actions = {
+  calendar: openCalendar, calClose: () => $('cal').close(),
   toggle: i => { openUpdate = openUpdate === i ? -1 : i; refresh('updates', i); },
   flip: i => { flipped[i] = !flipped[i]; refresh('players', i); },
-  pick: i => { tab = i ? 'tourneys' : 'games'; refresh('tabs', i); },
-  open: (i, b) => { lastFocus = b; showBig(i); document.querySelector('[data-do="closeG"]').focus(); },
+  pick: i => { tab = i ? 'games' : 'tourneys'; refresh('tabs', i); },
+  open: (i, b) => openView(gallery, i, b),
+  clip: (i, b) => openView(MOMENTS[moment].clips.map(c => ({ ...c, title: c.name + ': ' + c.what, kind: 'Clip coming soon' })), i, b),
+  moment: i => { moment = i; drawMoments(); $('list-motabs').children[i].focus({ preventScroll: true }); },
   prevG: () => showBig(big - 1), nextG: () => showBig(big + 1), closeG: closeBig
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-do]'); if (b) actions[b.dataset.do](Number(b.dataset.i), b); });
 document.addEventListener('keydown', e => { if ($('viewer').hidden) return; if (e.key === 'Escape') closeBig(); if (e.key === 'ArrowLeft') showBig(big - 1); if (e.key === 'ArrowRight') showBig(big + 1); });
-draw('roster', ROSTER.map(r => ({ ...r, team: TEAM }))); draw('gallery', gallery); draw('games', GAMES); draw('tourneys', TOURNAMENTS);
+draw('roster', ROSTER.map(r => ({ ...r, team: TEAM }))); if (MOMENTS.length) drawMoments(); else $('moments').hidden = true; if (SPOTLIGHT) draw('spotlight', [SPOTLIGHT]); else $('spotlight').hidden = true; draw('gallery', gallery); draw('games', GAMES); draw('tourneys', tourneys);
 render.updates(); render.players(); render.tabs();
+const pastSeasons = Object.keys(SEASONS).filter(id => id !== CURRENT_SEASON).sort().reverse().map(id => ({ id, ...SEASONS[id] }));
+draw('past', pastSeasons);
+$('past-note').textContent = pastSeasons.length ? 'Pick a season to see its team, tournaments, photos and videos.' : 'When this season ends, its team, tournaments, photos and videos will be saved here.';
+if (isPast) {
+  document.title = LABEL + ' season | Queens of the Court Volleyball';
+  ['top', 'spotlight', 'updates', 'past', 'list-tabs'].forEach(id => { $(id).hidden = true; });
+  $('archive-top').hidden = false;
+  document.querySelector('header a').href = './';
+  document.querySelector('header nav').innerHTML = '<a href="./" style="color: #ffd23f; text-decoration: none; padding: 12px 0">Current season</a><a href="./#past" style="color: #ffffff; text-decoration: none; padding: 12px 0">All past seasons</a>';
+}
 </script>
 </body>
 </html>
