@@ -84,6 +84,16 @@ URL:https://queensofthecourtvolleyball.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-06-13@queensofthecourtvolleyball.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270620
+SUMMARY:Volleyball: AAU Volleyball National Championship
+LOCATION:Orlando\, FL
+URL:https://queensofthecourtvolleyball.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-06-18@queensofthecourtvolleyball.com
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270618

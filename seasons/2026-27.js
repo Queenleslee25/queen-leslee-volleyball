@@ -71,29 +71,29 @@ SEASONS['2026-27'] = {
 
   // Answers go on the back of each card. note is for her Player of the Week highlight. First names only.
   players: [
-    { num: '#00', name: 'Player 1', pos: 'Position TBA', note: '',
+    { num: '#11', name: 'Name coming soon', pos: 'Libero', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 2', pos: 'Position TBA', note: '',
+    { num: '#27', name: 'Name coming soon', pos: 'Defensive Specialist', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 3', pos: 'Position TBA', note: '',
+    { num: '#7', name: 'Name coming soon', pos: 'Outside Hitter', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 4', pos: 'Position TBA', note: '',
+    { num: '#29', name: 'Name coming soon', pos: 'Setter', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 5', pos: 'Position TBA', note: '',
+    { num: '#8', name: 'Name coming soon', pos: 'Opposite Hitter', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 6', pos: 'Position TBA', note: '',
+    { num: '#25', name: 'Name coming soon', pos: 'Libero', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 7', pos: 'Position TBA', note: '',
+    { num: '#23', name: 'Name coming soon', pos: 'Outside Hitter', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 8', pos: 'Position TBA', note: '',
+    { num: '#3', name: 'Name coming soon', pos: 'Middle Blocker', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 9', pos: 'Position TBA', note: '',
+    { num: '#9', name: 'Name coming soon', pos: 'Middle Blocker', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 10', pos: 'Position TBA', note: '',
+    { num: '#14', name: 'Name coming soon', pos: 'Defensive Specialist', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 11', pos: 'Position TBA', note: '',
+    { num: '#4', name: 'Name coming soon', pos: 'Setter', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#00', name: 'Player 12', pos: 'Position TBA', note: '',
+    { num: '#13', name: 'Name coming soon', pos: 'Opposite Hitter', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' }
   ],
 
@@ -117,7 +117,7 @@ SEASONS['2026-27'] = {
     { dates: 'Mar 26–28', start: '2027-03-26', end: '2027-03-28', name: 'Asics Florida Volleyball Challenge', place: 'Orlando, FL' },
     { dates: 'Apr 2–4', start: '2027-04-02', end: '2027-04-04', name: 'Northeast GJNQ (NEQ) Weekend 3', place: 'Philadelphia, PA' },
     { dates: 'May 29–31', start: '2027-05-29', end: '2027-05-31', name: 'LOVB The Grand Championship', place: 'Orlando, FL' },
-    { dates: 'June TBD', name: 'AAU Volleyball National Championship', place: 'Orlando, FL' },
+    { dates: 'Jun 13–19', start: '2027-06-13', end: '2027-06-19', name: 'AAU Volleyball National Championship', place: 'Orlando, FL' },
     { dates: 'Jun 18–21', start: '2027-06-18', end: '2027-06-21', name: 'USAV Girls Junior National Championship* (if qualified)', place: 'Chicago, IL' }
   ]
 };
