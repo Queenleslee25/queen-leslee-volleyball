@@ -15,7 +15,7 @@ SEASONS['2026-27'] = {
         { name: 'Player name', what: 'The big play goes here', video: '' }
       ] },
     { tab: 'G.O.A.T. in the Making', title: 'G.O.A.T. in the Making',
-      about: 'Extraordinary highlights from each player.',
+      about: 'Greatest Of All Time, one highlight at a time.',
       clips: [
         { name: 'Player name', what: 'Her best moment goes here', video: '' },
         { name: 'Player name', what: 'Her best moment goes here', video: '' },
