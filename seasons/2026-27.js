@@ -64,40 +64,37 @@ SEASONS['2026-27'] = {
   // Answers go on the back of each card. note is for her Player of the Week highlight. First names only.
   players: [
     { num: '#00', name: 'Player 1', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 2', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 3', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 4', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 5', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 6', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 7', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 8', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 9', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 10', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 11', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' },
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#00', name: 'Player 12', pos: 'Position TBA', note: '',
-      dessert: '', talent: '', neverWithout: '', birdOrOwl: '' }
-  ],
-
-  games: [
-    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
-    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
-    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' },
-    { date: 'Date TBA', opp: 'Opponent TBA', place: 'Location TBA' }
+      dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' }
   ],
 
   // start and end run the countdown. Leave them out until the dates are set.
   // If a date changes, its file in the calendar folder must be updated too.
+  // Game times: add days to a tournament, like this. ref: true means we are reffing. court can be left out.
+  //   days: [{ day: 'Saturday, Jan 16', games: [
+  //     { time: '10:00 AM', opp: 'Team name', court: 'Court 4' },
+  //     { time: '11:00 AM', ref: true } ] }]
   tournaments: [
     { dates: 'Dec 12', start: '2026-12-12', end: '2026-12-12', name: 'OT Power League', place: 'Tampa, FL' },
     { dates: 'Jan 16–18', start: '2027-01-16', end: '2027-01-18', name: '2027 MLK Volleyball Summit – AAU Grand Prix', place: 'Miami Beach, FL' },
