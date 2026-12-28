@@ -30,14 +30,22 @@ SEASONS['2026-27'] = {
       ] }
   ],
 
+  // Queens of the Month. Two girls a month, first names only. The month changes by itself.
+  // Add each month when it starts, not early: this file is public.
+  //   queens: { '2027-01': [{ name: 'Name', photo: 'photos/name.jpg', why: 'Why she was picked.' }, { ... }] }
+  queens: {},
+
   // Shown near the top of the page. For a photo, put the file name between the marks, like 'photos/week1.jpg'.
   spotlight: {
     player: { week: 'DATE TBA', num: '#00', name: 'Player name', photo: '', why: 'What she did well this week, and the extra effort she put in, will go here.' },
     shoutouts: [
-      { award: 'Extra effort award', name: 'Player name', why: 'Who went above and beyond this week, and how.' },
-      { award: 'Team-first award', name: 'Player name', why: 'Who lifted up her teammates this week.' }
+      { award: 'Extra effort award', name: 'Player name', photo: '', why: 'Who went above and beyond this week, and how.' },
+      { award: 'Team-first award', name: 'Player name', photo: '', why: 'Who lifted up her teammates this week.' },
+      { award: 'Loudest teammate', name: 'Player name', photo: '', why: 'Who cheered the hardest for her team this week.' },
+      { award: "Coach's pick", name: 'Player name', photo: '', why: 'Something Coach Leslee loved seeing this week.' }
     ],
-    recap: { event: 'Tournament name', when: 'Dates TBA', text: 'How the weekend went, the best moments and what the girls are proud of will go here.' }
+    // First names only, by month. Never add dates or ages: the site is public.
+    birthdays: { January: [], February: [], March: [], April: [], May: [], June: [], July: [], August: [], September: [], October: [], November: [], December: [] }
   },
 
 
@@ -91,10 +99,15 @@ SEASONS['2026-27'] = {
 
   // start and end run the countdown. Leave them out until the dates are set.
   // If a date changes, its file in the calendar folder must be updated too.
+  // Game Day Essentials: what to pack for every tournament.
+  packing: ['Jersey', 'Spandex', 'Knee pads', 'Court shoes', 'Water bottle', 'Snacks'],
+
   // Game times: add days to a tournament, like this. ref: true means we are reffing. court can be left out.
-  //   days: [{ day: 'Saturday, Jan 16', games: [
+  //   days: [{ date: '2027-01-16', day: 'Saturday, Jan 16', games: [
   //     { time: '10:00 AM', opp: 'Team name', court: 'Court 4' },
   //     { time: '11:00 AM', ref: true } ] }]
+  // Game day info: any of these can be left out.
+  //   info: { arrive: '8:30 AM', uniform: 'Navy jersey', alsoBring: 'A chair', venue: 'Venue name' }
   tournaments: [
     { dates: 'Dec 12', start: '2026-12-12', end: '2026-12-12', name: 'OT Power League', place: 'Tampa, FL' },
     { dates: 'Jan 16–18', start: '2027-01-16', end: '2027-01-18', name: '2027 MLK Volleyball Summit – AAU Grand Prix', place: 'Miami Beach, FL' },

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Queens of the Court Volleyball</title>
 <link rel="icon" href="images/queens-logo.webp">
-<meta name="description" content="Queens of the Court Volleyball: roster, weekly updates, gallery and schedule.">
+<meta name="description" content="Queens of the Court Volleyball: roster, weekly updates, spotlight and schedule.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
@@ -27,7 +27,12 @@ button{font:inherit;cursor:pointer}
 .big{font:700 30px/1.1 Oswald,sans-serif;text-transform:uppercase}
 .why{font-size:16px;line-height:1.55}
 .side{display:flex;flex-direction:column;gap:12px}
-.shout{background:#fff;border:1px solid #d9deec;border-radius:12px;padding:16px 20px}
+.shout{display:grid;grid-template-columns:140px 1fr;min-height:170px;background:#fff;border:4px solid #ff2e93;border-radius:14px;overflow:hidden}
+.awards{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px}
+.shout:nth-child(4n+2),.shout:nth-child(4n+3){border-color:#ffd23f}
+.shout>div:last-child{padding:16px 18px;align-self:center}
+.spic{position:relative;display:grid;place-items:center;background:#18295a;color:#dfe5f5;font-size:14px}
+.spic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
 .recap{flex:1;background:#ffd23f;border-radius:12px;padding:18px 20px}
 .nm{font:600 21px/1.3 Oswald,sans-serif}
 @media (max-width:860px){.spot{grid-template-columns:1fr}}
@@ -83,6 +88,26 @@ h2{line-height:1.12!important}
 .slot{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid #33457c;font-size:16px}
 .slot .at{flex:0 0 84px;font-weight:700;color:#ffd23f}.slot .vs{flex:1;font-weight:600}.slot .ct{font-size:14px;color:#dfe5f5}
 .slot.ref .vs{font-weight:400;color:#ff9fd0}
+.gday{background:#fff;border:3px solid #ff2e93;border-radius:12px;padding:14px 16px;margin-bottom:10px;color:#0d1b3e}
+.gday h3{margin:0 0 8px;font:600 20px/1.2 Oswald,sans-serif}
+.gday .pk{margin:0 0 8px;font-size:13px;font-weight:700;color:#c4006a}.gday ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.gday li{background:#0d1b3e;color:#fff;border-radius:999px;padding:7px 14px;font-size:15px;font-weight:600}.gday li::before{content:'\2713';color:#ffd23f;margin-right:7px}
+.gday dl{margin:0 0 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 20px}
+.gday dt{font-size:13px;font-weight:700;color:#c4006a}.gday dd{margin:2px 0 0;font-size:15px;line-height:1.45}
+.gday a{display:inline-block;padding:4px 0;color:#c4006a;font-weight:700}
+.bday{flex:1;background:#ffd23f;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.bday ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.bday li{background:#0d1b3e;color:#fff;border-radius:999px;padding:8px 16px;font-weight:700}
+#count-today{max-width:1120px;margin:0 auto;padding:0 24px 24px}#count-today:empty{display:none}#count-today .chg{color:#0d1b3e}
+.dir{display:block;padding:8px 0;color:#c4006a;font-size:14px;font-weight:700}
+.queens{background:#0d1b3e;color:#fff;border:6px solid #ff2e93;border-radius:20px;padding:24px}
+.queens p{margin:0}.qhead{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.qhead h2{margin:0;font:700 36px/1.1 Oswald,sans-serif;text-transform:uppercase;color:#ffd23f}
+.qrow{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.queen{display:grid;grid-template-columns:170px 1fr;min-height:210px;background:#18295a;border:3px solid #ffd23f;border-radius:14px;overflow:hidden}
+.queen .spic{background:#2a4080}.queen>div:last-child{padding:18px;align-self:center}
+.queen .nm{font-size:26px;text-transform:uppercase}.queen .why{margin-top:4px;color:#dfe5f5}
+@media (max-width:860px){.queens{padding:16px 12px}.qhead{gap:10px;margin-bottom:12px}.qhead h2{font-size:26px}.qrow{gap:10px}.queen{grid-template-columns:1fr;grid-template-rows:150px 1fr;min-height:0}.queen>div:last-child{padding:12px;align-self:start}.queen .nm{font-size:21px}.queen .why{font-size:14px;line-height:1.4}}
 .chg{margin:0;font-size:14px;color:#3b4663}
 .calbtn{min-height:48px;padding:12px 20px;border:0;border-radius:8px;background:#0d1b3e;color:#fff;font-weight:700}
 #cal{width:min(420px,calc(100vw - 32px));padding:24px;border:0;border-top:6px solid #ff2e93;border-radius:12px;color:#0d1b3e;font:16px/1.5 Inter,system-ui,sans-serif}
@@ -114,10 +139,11 @@ tr.done td{color:#626b82!important;font-weight:400!important}
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 15px; font-weight: 600">
 <a href="#schedule" style="color: #ffd23f; text-decoration: none; padding: 12px 0">Schedule</a>
 <a href="#roster" style="color: #ffffff; text-decoration: none; padding: 12px 0">Meet the team</a>
-<a href="#gallery" style="color: #ffffff; text-decoration: none; padding: 12px 0">Gallery</a>
 <a href="#spotlight" style="color: #ffffff; text-decoration: none; padding: 12px 0">Spotlight</a>
+<a href="#gallery" style="color: #ffffff; text-decoration: none; padding: 12px 0">Gallery</a>
 <a href="#updates" style="color: #ffffff; text-decoration: none; padding: 12px 0">Sidelines</a>
 <a href="#past" style="color: #ffffff; text-decoration: none; padding: 12px 0">Past seasons</a>
+<a href="#essentials" style="color: #ffffff; text-decoration: none; padding: 12px 0">Game day</a>
 </nav>
 </div>
 </header>
@@ -134,7 +160,7 @@ tr.done td{color:#626b82!important;font-weight:400!important}
 <div style="position: relative; max-width: 1120px; margin: 0 auto; padding: 80px 24px 104px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
 <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px">
 <h1 style="margin: 0; font-family: Oswald, sans-serif; font-size: clamp(40px, 11vw, 60px); line-height: 1.02; font-weight: 700; text-transform: uppercase; max-width: 780px">Everything parents need, <span style="color: #ffd23f">all in one place.</span></h1>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 600px; color: #dfe5f5">Meet the team, read this week's news, watch our girls in action and check game dates.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 600px; color: #dfe5f5">Check game times, meet the team and see our girls in action.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
 <a href="#schedule" style="background: #ffd23f; color: #0d1b3e; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 8px">View our schedule</a>
 <a href="#updates" style="border: 2px solid #ff2e93; color: #ffffff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 8px">From the Sidelines</a>
@@ -154,7 +180,13 @@ tr.done td{color:#626b82!important;font-weight:400!important}
 <p id="count-name" style="margin: 0; font-family: Oswald, sans-serif; font-size: 26px; line-height: 1.2; font-weight: 600"></p>
 <p id="count-when" style="margin: 4px 0 0; font-size: 16px; font-weight: 500"></p></div>
 <button type="button" class="calbtn" id="count-cal" data-do="calendar">Add to calendar</button>
-</div></section>
+</div>
+<div id="count-today"></div></section>
+
+<section id="queens" hidden style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 0; scroll-margin-top: 80px">
+<div class="queens"><div class="qhead"><svg width="54" height="42" viewBox="0 0 54 42" aria-hidden="true"><path d="M5 34L2 10L15 21L27 3L39 21L52 10L49 34Z" fill="#ffd23f" stroke="#b67c0c" stroke-width="2" stroke-linejoin="round"/><rect x="5" y="34" width="44" height="6" rx="2" fill="#ffd23f" stroke="#b67c0c" stroke-width="2"/><circle cx="27" cy="26" r="3.5" fill="#ff2e93"/><circle cx="15" cy="28" r="2.5" fill="#fff"/><circle cx="39" cy="28" r="2.5" fill="#fff"/></svg><div><p id="queens-month" class="lab" style="color:#ff7fbe"></p><h2>Queens of the Month</h2></div></div>
+<div id="list-queens" class="qrow"></div></div>
+</section>
 
 <section id="archive-top" hidden style="background: #0d1b3e; color: #ffffff">
 <div style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 40px">
@@ -239,6 +271,13 @@ tr.done td{color:#626b82!important;font-weight:400!important}
 <div id="list-past" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"></div>
 </section>
 
+<section id="essentials" hidden style="max-width: 1120px; margin: 0 auto; padding: 8px 24px 64px; scroll-margin-top: 80px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">BE READY</p>
+<h2 style="margin: 0 0 8px; font-family: Oswald, sans-serif; font-size: 40px; line-height: 1.15; text-transform: uppercase">Game Day Essentials</h2>
+<p style="margin: 0 0 20px; font-size: 16px; color: #3b4663">What every player needs for every tournament.</p>
+<div id="essentials-card"></div>
+</section>
+
 <footer style="background: #0d1b3e; color: #dfe5f5; border-top: 6px solid #ffd23f">
 <div style="max-width: 1120px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px">
 <span style="display: flex; align-items: center; gap: 10px"><img src="images/queens-logo.webp" alt="Queens of the Court Volleyball" width="76" height="76" style="flex:none"></span>
@@ -283,21 +322,51 @@ const now = new Date(), today = dayNumber(now.getFullYear(), now.getMonth() + 1,
 const next = isPast ? undefined : TOURNAMENTS.filter(t => t.start && parseDay(t.end) >= today).sort((a, b) => parseDay(a.start) - parseDay(b.start))[0];
 const daysLeft = next ? parseDay(next.start) - today : null;
 const tourneys = TOURNAMENTS.map(t => ({ ...t, live: daysLeft <= 0, canAdd: !isPast && !!t.start && parseDay(t.end) >= today, state: t === next ? 'next' : !isPast && t.end && parseDay(t.end) < today ? 'done' : '' }));
+const PACKING = isPast ? [] : SEASONS[seasonId].packing || [];
+const infoCard = (info, place, title = true) => {
+  const i = info || {};
+  const rows = [['Arrive by', i.arrive], ['Uniform', i.uniform], ['Also bring', i.alsoBring]].filter(r => r[1]).map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join('')
+    + (i.venue ? `<div><dt>Venue</dt><dd>${esc(i.venue)} <a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(i.venue + ', ' + place)}" target="_blank" rel="noopener">Get directions</a></dd></div>` : '');
+  if (!rows && !PACKING.length) return '';
+  return `<div class="gday">${title ? "<h3>Game Day Essentials</h3>" : ""}${rows ? `<dl>${rows}</dl>` : ''}${PACKING.length ? `<p class="pk">What to pack</p><ul>${PACKING.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}</div>`;
+};
+const dayCard = d => `<div class="day"><h3>${esc(d.day)}</h3>${d.games.map(g => `<div class="slot${g.ref ? " ref" : ""}"><span class="at">${esc(g.time)}</span><span class="vs">${g.ref ? "We ref" + (g.ref === true ? "" : ": " + esc(g.ref)) : "vs " + esc(g.opp)}</span>${g.court ? `<span class="ct">${esc(g.court)}</span>` : ""}</div>`).join("")}</div>`;
 if (next) {
   document.getElementById('count-num').textContent = daysLeft > 1 ? daysLeft + ' days to go' : daysLeft === 1 ? 'Tomorrow' : 'Game day!';
   if (daysLeft <= 0) document.getElementById('count-label').textContent = 'HAPPENING NOW';
   document.getElementById('count-name').textContent = next.name;
   document.getElementById('count-when').textContent = next.dates + ' · ' + next.place;
   document.getElementById('count-cal').dataset.i = TOURNAMENTS.indexOf(next);
+  // From the day before, show the game day info and that day's games at the top.
+  if (daysLeft <= 1) {
+    const day = (next.days || []).filter(d => d.date && parseDay(d.date) === (daysLeft === 1 ? today + 1 : today));
+    document.getElementById('count-today').innerHTML = infoCard(next.info, next.place) + day.map(dayCard).join('') + (day.length ? '<p class="chg">Times can change on the day. Check back before you leave.</p>' : '');
+  }
+  // On other days the essentials have their own section under the schedule.
+  if (daysLeft > 1) {
+    const card = infoCard(next.info, next.place, false);
+    document.getElementById('essentials-card').innerHTML = card;
+    document.getElementById('essentials').hidden = !card;
+  }
   document.getElementById('countdown').hidden = false;
 }
 const ytId = u => (String(u || '').match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/|live\/)([\w-]{11})/) || [])[1];
 const play = '<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>';
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+// Shows this month's birthdays, or the next month that has any. Month and first names only.
+const birthdayCard = b => {
+  if (!b) return '';
+  const m = [...Array(12).keys()].map(k => (now.getMonth() + k) % 12).find(k => (b[MONTHS[k]] || []).length);
+  const soon = m !== undefined && m !== now.getMonth();
+  return `<div class="bday"><p class="lab">TEAM BIRTHDAYS</p><p class="big">${m === undefined ? 'Happy birthday!' : (soon ? 'Coming up in ' : 'Happy birthday, ') + MONTHS[m] + (soon ? '' : ' girls!')}</p>${m === undefined ? '<p class="why">Birthday shoutouts are coming soon.</p>' : `<ul>${b[MONTHS[m]].map(n => `<li>${esc(n)}</li>`).join('')}</ul>`}</div>`;
+};
 const templates = {
 motabs: (m, i) => `<button type="button" data-do="moment" data-i="${i}" aria-pressed="${moment === i}">${esc(m.tab)}</button>`,
 clips: (c, i) => `<button type="button" data-do="clip" data-i="${i}"><div class="clip"${ytId(c.video) ? ` style="background-image:url(https://i.ytimg.com/vi/${ytId(c.video)}/hqdefault.jpg)"` : ''}>${play}${ytId(c.video) ? '' : 'Clip coming soon'}</div><b>${esc(c.name)}</b><span>${esc(c.what)}</span></button>`,
+queens: q => `<div class="queen"><div class="spic">${q.photo ? `<img src="${esc(q.photo)}" alt="${esc(q.name)}">` : 'Player photo'}</div><div><p class="nm">${esc(q.name)}</p><p class="why">${esc(q.why)}</p></div></div>`,
 spotlight: s => `<div class="potw"><div class="pic">${s.player.photo ? `<img src="${esc(s.player.photo)}" alt="${esc(s.player.name)}">` : 'Player photo'}</div><div><p class="lab" style="color:#ffd23f">PLAYER OF THE WEEK</p><p class="big">${esc(s.player.name)} ${esc(s.player.num)}</p><p class="why" style="color:#dfe5f5">${esc(s.player.why)}</p><p style="margin-top:auto;font-size:13px;color:#ff7fbe">${esc(s.player.week)}</p></div></div>
-<div class="side">${s.shoutouts.map(x => `<div class="shout"><p class="lab" style="color:#c4006a">${esc(x.award).toUpperCase()}</p><p class="nm">${esc(x.name)}</p><p class="why">${esc(x.why)}</p></div>`).join('')}<div class="recap"><p class="lab">TOURNAMENT RECAP</p><p class="nm">${esc(s.recap.event)}</p><p style="font-size:14px;margin:2px 0 6px">${esc(s.recap.when)}</p><p class="why">${esc(s.recap.text)}</p></div></div>`,
+${birthdayCard(s.birthdays)}${s.recap ? `<div class="recap"><p class="lab">TOURNAMENT RECAP</p><p class="nm">${esc(s.recap.event)}</p><p style="font-size:14px;margin:2px 0 6px">${esc(s.recap.when)}</p><p class="why">${esc(s.recap.text)}</p></div>` : ""}
+<div class="awards">${s.shoutouts.map(x => `<div class="shout"><div class="spic">${x.photo ? `<img src="${esc(x.photo)}" alt="${esc(x.name)}">` : 'Player photo'}</div><div><p class="lab" style="color:#c4006a">${esc(x.award).toUpperCase()}</p><p class="nm">${esc(x.name)}</p><p class="why">${esc(x.why)}</p></div></div>`).join('')}</div>`,
 past: (p, i) => `<a href="?season=${esc(p.id)}" style="display: flex; flex-direction: column; gap: 6px; background: #0d1b3e; color: #ffffff; text-decoration: none; border-radius: 12px; border-top: 6px solid #ff2e93; padding: 22px"><span style="font-family: Oswald, sans-serif; font-size: 30px; color: #ffd23f">${esc(p.label)}</span><span>${esc(p.team)} · ${p.tournaments.length} tournaments</span><span style="font-weight: 700; text-decoration: underline">See the team, photos, videos and schedule</span></a>`,
 updates: (u, i) => `<article class="side-week"><div class="side-top"><p class="nm">${esc(u.week)}</p><button type="button" data-do="toggle" data-i="${i}" aria-expanded="${esc(u.expanded)}">${esc(u.label)}</button></div>${u.open ? `<div class="side-notes">${[['What we accomplished', u.accomplished, '#ffd23f'], ["What we're working on", u.workingOn, '#ff2e93'], ['Homework for the girls', u.homework, '#0d1b3e']].map(([t, list, c]) => `<div style="border-top-color:${c}"><h3>${t}</h3><ul>${list.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><div class="side-fun"><div class="motiv"><h3>Weekly motivation</h3><p>${esc(u.motivation)}</p></div><div class="funny"><h3>Funny moment of the week</h3><p>${esc(u.funny)}</p></div></div>${u.note ? `<p class="side-note">${esc(u.note)}</p>` : ''}` : ''}</article>`,
 gallery: (g, i) => `<button type="button" data-do="open" data-i="${i}" style="padding: 0; border: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 8px; color: #ffffff">
@@ -331,15 +400,16 @@ ${p.note ? `<span style="font-size: 14px; line-height: 1.4; color: #dfe5f5">${es
 `:""}
 </div>
 </button>`,
-tourneys: (x, i) => `<tr class="${x.state}" style="border-top: 1px solid #d9deec"><td style="padding: 14px 20px; font-weight: 700; color: #c4006a">${esc(x.dates)}</td><td style="padding: 14px 20px; font-weight: 600">${esc(x.name)}${x.state === "next" ? `<span class="tag">${x.live ? "NOW" : "NEXT"}</span>` : ""}${x.canOpen ? `<button type="button" class="see" data-do="times" data-i="${i}" aria-expanded="${x.open}" aria-label="Game times for ${esc(x.name)}">${x.open ? "Game times ▴" : "Game times ▾"}</button>` : ""}${x.canAdd ? `<button type="button" class="cal" data-do="calendar" data-i="${i}" aria-label="Add ${esc(x.name)} to calendar">+ Add to calendar</button>` : ""}</td><td style="padding: 14px 20px">${esc(x.place)}</td></tr>${x.open ? `<tr class="times ${x.state}"><td colspan="3">${x.days ? x.days.map(d => `<div class="day"><h3>${esc(d.day)}</h3>${d.games.map(g => `<div class="slot${g.ref ? " ref" : ""}"><span class="at">${esc(g.time)}</span><span class="vs">${g.ref ? "We ref" + (g.ref === true ? "" : ": " + esc(g.ref)) : "vs " + esc(g.opp)}</span>${g.court ? `<span class="ct">${esc(g.court)}</span>` : ""}</div>`).join("")}</div>`).join("") + `<p class="chg">Times can change on the day. Check back before you leave.</p>` : `<p class="chg">Game times aren't out yet. We'll post them here as soon as we have them.</p>`}</td></tr>` : ""}`
+tourneys: (x, i) => `<tr class="${x.state}" style="border-top: 1px solid #d9deec"><td style="padding: 14px 20px; font-weight: 700; color: #c4006a">${esc(x.dates)}</td><td style="padding: 14px 20px; font-weight: 600">${esc(x.name)}${x.state === "next" ? `<span class="tag">${x.live ? "NOW" : "NEXT"}</span>` : ""}${x.canOpen ? `<button type="button" class="see" data-do="times" data-i="${i}" aria-expanded="${x.open}" aria-label="Game times for ${esc(x.name)}">${x.open ? "Game times ▴" : "Game times ▾"}</button>` : ""}${x.canAdd ? `<button type="button" class="cal" data-do="calendar" data-i="${i}" aria-label="Add ${esc(x.name)} to calendar">+ Add to calendar</button>` : ""}</td><td style="padding: 14px 20px">${x.info && x.info.venue ? `<b style="display:block">${esc(x.info.venue)}</b>` : ""}${esc(x.place)}${x.info && x.info.venue && x.state !== "done" ? `<a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(x.info.venue + ", " + x.place)}" target="_blank" rel="noopener">Get directions</a>` : ""}</td></tr>${x.open ? `<tr class="times ${x.state}"><td colspan="3">${x.days ? x.days.map(dayCard).join("") + `<p class="chg">Times can change on the day. Check back before you leave.</p>` : `<p class="chg">Game times aren't out yet. We'll post them here as soon as we have them.</p>`}</td></tr>` : ""}`
 };
-const MOMENTS = SEASONS[seasonId].moments || [];
+// Only clips, photos and videos that are really there are shown. Empty sections and their menu links stay hidden.
+const MOMENTS = (SEASONS[seasonId].moments || []).map(m => ({ ...m, clips: m.clips.filter(c => ytId(c.video)) })).filter(m => m.clips.length);
 let moment = 0, viewList = [];
 const openTimes = {}; tourneys.forEach((t, i) => { if (t.state === 'next' && t.live && t.days) openTimes[i] = true; });
 let openUpdate = 0, big = null, lastFocus = null;
 const flipped = {};
 const draw = (name, rows) => { $('list-' + name).innerHTML = rows.map(templates[name]).join(''); };
-const gallery = GALLERY.map(g => ({ isVideo: !!g.video, video: g.video, photo: g.photo, title: g.title, kind: g.video ? 'Video coming soon' : 'Photo coming soon', ring: g.video ? '#ffd23f' : '#ff2e93' }));
+const gallery = GALLERY.filter(g => g.photo || ytId(g.video)).map(g => ({ isVideo: !!g.video, video: g.video, photo: g.photo, title: g.title, kind: g.video ? 'Video coming soon' : 'Photo coming soon', ring: g.video ? '#ffd23f' : '#ff2e93' }));
 const render = {
   tourneys: () => draw('tourneys', tourneys.map((t, i) => ({ ...t, open: !!openTimes[i], canOpen: !!t.days || t.state === 'next' }))),
   updates: () => draw('updates', UPDATES.map((u, i) => ({ ...u, open: openUpdate === i, expanded: openUpdate === i, label: openUpdate === i ? 'Close' : 'Open' }))),
@@ -383,9 +453,19 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-do]'
 document.addEventListener('keydown', e => { if ($('viewer').hidden) return; if (e.key === 'Escape') closeBig(); if (e.key === 'ArrowLeft') showBig(big - 1); if (e.key === 'ArrowRight') showBig(big + 1); });
 if (MOMENTS.length) drawMoments(); else $('moments').hidden = true; if (SPOTLIGHT) draw('spotlight', [SPOTLIGHT]); else $('spotlight').hidden = true; draw('gallery', gallery); render.tourneys();
 render.updates(); render.players();
+// Queens of the Month: shows this month's girls, or the latest month that has any. Hidden until there are some.
+const queenMonth = isPast ? undefined : Object.keys(SEASONS[seasonId].queens || {}).filter(k => k <= now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') && SEASONS[seasonId].queens[k].length).sort().pop();
+if (queenMonth) {
+  draw('queens', SEASONS[seasonId].queens[queenMonth]);
+  $('queens-month').textContent = (MONTHS[queenMonth.slice(5) - 1] + ' ' + queenMonth.slice(0, 4)).toUpperCase();
+  $('queens').hidden = false;
+}
 const pastSeasons = Object.keys(SEASONS).filter(id => id !== CURRENT_SEASON).sort().reverse().map(id => ({ id, ...SEASONS[id] }));
 draw('past', pastSeasons);
-$('past-note').textContent = pastSeasons.length ? 'Pick a season to see its team, tournaments, photos and videos.' : 'When this season ends, its team, tournaments, photos and videos will be saved here.';
+$('past-note').textContent = 'Pick a season to see its team, tournaments, photos and videos.';
+if (!pastSeasons.length) $('past').hidden = true;
+if (!gallery.length) $('gallery').hidden = true;
+document.querySelectorAll('nav a').forEach(a => { a.hidden = $(a.hash.slice(1)).hidden; });
 if (isPast) {
   document.title = LABEL + ' season | Queens of the Court Volleyball';
   ['top', 'spotlight', 'updates', 'past'].forEach(id => { $(id).hidden = true; });
