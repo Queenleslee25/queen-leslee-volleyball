@@ -40,20 +40,6 @@ SEASONS['2026-27'] = {
     recap: { event: 'Tournament name', when: 'Dates TBA', text: 'How the weekend went, the best moments and what the girls are proud of will go here.' }
   },
 
-  roster: [
-    { num: '00', name: 'Player 1', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 2', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 3', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 4', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 5', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 6', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 7', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 8', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 9', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 10', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 11', pos: 'Position TBA', grade: 'TBA' },
-    { num: '00', name: 'Player 12', pos: 'Position TBA', grade: 'TBA' }
-  ],
 
   // From the Sidelines. Newest week first. Put each point in 'quotes' with a comma between them.
   updates: [
