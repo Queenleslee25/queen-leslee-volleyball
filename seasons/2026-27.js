@@ -5,6 +5,10 @@ SEASONS['2026-27'] = {
   team: '12U',
   scheduleTitle: 'OT 12 O Leslee - 2026-27',
 
+  // Play of the Week (Mic Drop Moment). Change it each week. Paste a YouTube link between the marks after video.
+  // The section and its menu tab stay hidden until there is a link.
+  playOfTheWeek: { week: '', name: 'Who will it be?', what: 'The one play everybody is talking about goes here.', video: '' },
+
   // Clips. Paste a YouTube link between the marks after video.
   moments: [
     { tab: 'Playing with Passion', title: 'Players Playing with Passion',
@@ -75,25 +79,25 @@ SEASONS['2026-27'] = {
   players: [
     { num: '#11', name: 'Annabella', pos: 'Libero', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#27', name: 'Ashlynn', pos: 'Defensive Specialist', note: '',
+    { num: '#27', name: 'Ashlynn', pos: 'Defensive Specialist', photo: 'images/players/ashlynn.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#7', name: 'Aurie', pos: 'Outside Hitter', note: '',
+    { num: '#7', name: 'Aurie', pos: 'Outside Hitter', photo: 'images/players/aurie.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#29', name: 'Ava', pos: 'Setter', note: '',
+    { num: '#29', name: 'Ava', pos: 'Setter', photo: 'images/players/ava.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#8', name: 'Eliana', pos: 'Opposite Hitter', note: '',
+    { num: '#8', name: 'Eliana', pos: 'Opposite Hitter', photo: 'images/players/eliana.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#25', name: 'Emma', pos: 'Libero', note: '',
+    { num: '#25', name: 'Emma', pos: 'Libero', photo: 'images/players/emma.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#23', name: 'Harper O', pos: 'Outside Hitter', note: '',
+    { num: '#23', name: 'Harper O', pos: 'Outside Hitter', photo: 'images/players/harper-o.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#3', name: 'Harper P', pos: 'Middle Blocker', note: '',
+    { num: '#3', name: 'Harper P', pos: 'Middle Blocker', photo: 'images/players/harper-p.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#9', name: 'Janessa', pos: 'Middle Blocker', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#14', name: 'Kinsley', pos: 'Defensive Specialist', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#4', name: 'Luci', pos: 'Setter', note: '',
+    { num: '#4', name: 'Luci', pos: 'Setter', photo: 'images/players/luci.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#13', name: 'Olivia', pos: 'Opposite Hitter', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' }

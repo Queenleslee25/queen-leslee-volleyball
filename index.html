@@ -27,6 +27,11 @@ button{font:inherit;cursor:pointer}
 .big{font:700 30px/1.1 Oswald,sans-serif;text-transform:uppercase}
 .why{font-size:16px;line-height:1.55}
 .side{display:flex;flex-direction:column;gap:12px}
+.play{display:grid;grid-template-columns:1.5fr 1fr;background:#0d1b3e;color:#fff;border:6px solid #ffd23f;border-radius:16px;overflow:hidden}
+.pvid{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;aspect-ratio:16/9;width:100%;padding:0;border:0;background:#18295a center/cover;color:#dfe5f5;font:inherit;font-size:15px}
+button.pvid{cursor:pointer}
+.ptxt{padding:24px;display:flex;flex-direction:column;justify-content:center;gap:8px}.ptxt p{margin:0}
+@media (max-width:760px){.play{grid-template-columns:1fr}.ptxt{padding:20px}}
 .shout{display:grid;grid-template-columns:140px 1fr;min-height:170px;background:#fff;border:4px solid #ff2e93;border-radius:14px;overflow:hidden}
 .awards{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px}
 .shout:nth-child(4n+2),.shout:nth-child(4n+3){border-color:#ffd23f}
@@ -122,7 +127,7 @@ h2{line-height:1.12!important}
 tr.next{background:#fff4c7}
 tr.done td{color:#626b82!important;font-weight:400!important}
 .tag{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:4px;background:#ff2e93;color:#0d1b3e;font-size:12px;font-weight:700}
-@media (max-width:760px){#top svg[role=img]{display:none}#top h1{font-size:clamp(34px,11.4vw,54px)!important}#top>div{padding:24px 24px 82px!important}#top>div>div{flex-basis:100%!important}#top>div a{padding:13px clamp(7px,2.7vw,13px)!important;font-size:clamp(12.5px,3.5vw,14px);white-space:nowrap}#top>div div:has(>a){gap:8px!important;align-items:center}.tag{margin-left:0}header{position:static!important}header>div,header nav{justify-content:center!important}header>div>a{max-width:100%}header>div>a>span{text-align:center;white-space:nowrap;font-size:clamp(16px,5.3vw,22px)!important;line-height:1.3}header>div>a>span>span{display:block}section{scroll-margin-top:0!important}#schedule table{min-width:0!important;font-size:14px!important}#schedule th,#schedule td{padding:12px 7px!important}#schedule td:first-child{white-space:nowrap}#schedule>div{padding:28px 14px!important}#schedule .times td{padding:0 8px 14px!important}.see{padding:8px 9px;white-space:nowrap;font-size:13px}.slot{gap:8px;font-size:15px}.slot .at{flex-basis:72px}}
+@media (max-width:760px){#top svg[role=img]{display:none}#top h1{font-size:clamp(34px,11.4vw,54px)!important}#top>div{padding:24px 24px 82px!important}#top>div>div{flex-basis:100%!important}#top>div a{padding:13px clamp(7px,2.7vw,13px)!important;font-size:clamp(12.5px,3.5vw,14px);white-space:nowrap}#top>div div:has(>a){gap:8px!important;align-items:center}.tag{margin-left:0}header nav{gap:0 12px!important}header{position:static!important}header>div,header nav{justify-content:center!important}header>div>a{max-width:100%}header>div>a>span{text-align:center;white-space:nowrap;font-size:clamp(16px,5.3vw,22px)!important;line-height:1.3}header>div>a>span>span{display:block}section{scroll-margin-top:0!important}#schedule table{min-width:0!important;font-size:14px!important}#schedule th,#schedule td{padding:12px 7px!important}#schedule td:first-child{white-space:nowrap}#schedule>div{padding:28px 14px!important}#schedule .times td{padding:0 8px 14px!important}.see{padding:8px 9px;white-space:nowrap;font-size:13px}.slot{gap:8px;font-size:15px}.slot .at{flex-basis:72px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -139,11 +144,12 @@ tr.done td{color:#626b82!important;font-weight:400!important}
 <img src="images/queens-logo.webp" alt="" width="76" height="76" style="flex:none">
 <span style="font-family: Oswald, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: 1.5px">QUEENS OF THE COURT <span style="color: #ff2e93">VOLLEYBALL</span></span>
 </a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 15px; font-weight: 600">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 14px; font-size: 14px; font-weight: 600">
 <a href="#schedule" style="color: #ffd23f; text-decoration: none; padding: 12px 0">Schedule</a>
 <a href="#roster" style="color: #ffffff; text-decoration: none; padding: 12px 0">Meet the Squad</a>
 <a href="#spotlight" style="color: #ffffff; text-decoration: none; padding: 12px 0">Spotlight</a>
 <a href="#updates" style="color: #ffffff; text-decoration: none; padding: 12px 0">Sidelines</a>
+<a href="#play" style="color: #ffffff; text-decoration: none; padding: 12px 0">Play of the Week</a>
 <a href="#past" style="color: #ffffff; text-decoration: none; padding: 12px 0">Past seasons</a>
 <a href="#essentials" style="color: #ffffff; text-decoration: none; padding: 12px 0">Game day</a>
 <a href="#gallery" style="color: #ffffff; text-decoration: none; padding: 12px 0">Gallery</a>
@@ -235,6 +241,12 @@ tr.done td{color:#626b82!important;font-weight:400!important}
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">CELEBRATING OUR GIRLS</p>
 <h2 style="margin: 0 0 20px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Team spotlight</h2>
 <div class="spot" id="list-spotlight"></div>
+</section>
+
+<section id="play" style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 24px; scroll-margin-top: 80px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">EVERYBODY'S TALKING ABOUT IT</p>
+<h2 style="margin: 0 0 20px; font-family: Oswald, sans-serif; font-size: 40px; line-height: 1.15; text-transform: uppercase">Play of the Week</h2>
+<div id="list-play"></div>
 </section>
 
 <section id="moments" style="max-width: 1120px; margin: 0 auto; padding: 8px 24px 24px; scroll-margin-top: 80px">
@@ -368,6 +380,7 @@ const birthdayCard = b => {
 };
 const templates = {
 motabs: (m, i) => `<button type="button" data-do="moment" data-i="${i}" aria-pressed="${moment === i}">${esc(m.tab)}</button>`,
+play: (c, i) => `<div class="play"><${ytId(c.video) ? 'button type="button" data-do="play" data-i="0" aria-label="Watch the Play of the Week"' : 'div'} class="pvid"${ytId(c.video) ? ` style="background-image:url(https://i.ytimg.com/vi/${ytId(c.video)}/hqdefault.jpg)"` : ''}>${play}${ytId(c.video) ? '' : '<span>Video coming soon</span>'}</${ytId(c.video) ? 'button' : 'div'}><div class="ptxt"><svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true"><g transform="rotate(38 29 29)"><rect x="24" y="24" width="10" height="28" rx="4" fill="#fff"/><rect x="21" y="21" width="16" height="6" rx="2" fill="#ff2e93"/><circle cx="29" cy="12" r="11" fill="#ffd23f"/><path d="M19 9H39M19 15H39M25 2V22M33 2V22" stroke="#0d1b3e" stroke-width="1.6"/></g></svg><p class="big" style="color:#ffd23f">Mic Drop Moment</p><p class="nm">${esc(c.name)}</p><p class="why">${esc(c.what)}</p>${c.week ? `<p style="font-size:13px;color:#ff7fbe">${esc(c.week)}</p>` : ''}</div></div>`,
 clips: (c, i) => `<button type="button" data-do="clip" data-i="${i}"><div class="clip"${ytId(c.video) ? ` style="background-image:url(https://i.ytimg.com/vi/${ytId(c.video)}/hqdefault.jpg)"` : ''}>${play}${ytId(c.video) ? '' : 'Clip coming soon'}</div><b>${esc(c.name)}</b><span>${esc(c.what)}</span></button>`,
 queens: q => `<div class="queen"><div class="spic">${q.photo ? `<img src="${esc(q.photo)}" alt="${esc(q.name)}">` : 'Player photo'}</div><div><p class="nm">${esc(q.name)}</p><p class="why">${esc(q.why)}</p></div></div>`,
 spotlight: s => `<div class="potw"><div class="pic">${s.player.photo ? `<img src="${esc(s.player.photo)}" alt="${esc(s.player.name)}">` : 'Player photo'}</div><div><p class="lab" style="color:#ff7fbe">PLAYER OF THE WEEK</p><p class="big" style="color:#ffd23f">${esc(s.player.award)}</p><p class="why" style="color:#dfe5f5">${esc(s.player.about)}</p><p class="nm">${esc(s.player.name)} ${esc(s.player.num)}</p>${s.player.why ? `<p class="why">${esc(s.player.why)}</p>` : ""}<p style="margin-top:auto;font-size:13px;color:#ff7fbe">${esc(s.player.week)}</p></div></div>
@@ -388,7 +401,7 @@ players: (p, i) => `<button type="button" data-do="flip" data-i="${i}" aria-pres
 <div style="background: #0d1b3e; border-radius: 10px; overflow: hidden; min-height: 440px; display: flex; flex-direction: column">
 ${p.front?`
 <div style="position: relative; flex: 1 1 auto; background: #18295a; display: flex; align-items: center; justify-content: center; color: #dfe5f5; font-size: 14px">
-Player photo
+${p.photo ? `<img src="${esc(p.photo)}" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%">` : 'Player photo'}
 <span style="position: absolute; top: 10px; left: 10px; background: #ffd23f; color: #0d1b3e; font-family: Oswald, sans-serif; font-size: 22px; font-weight: 700; padding: 2px 10px; border-radius: 6px">${esc(p.num)}</span>
 </div>
 <div style="padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; border-top: 4px solid #ffd23f">
@@ -415,6 +428,7 @@ const openTimes = {}; tourneys.forEach((t, i) => { if (t.state === 'next' && t.l
 let openUpdate = 0, big = null, lastFocus = null;
 const flipped = {};
 const draw = (name, rows) => { $('list-' + name).innerHTML = rows.map(templates[name]).join(''); };
+const PLAY = SEASONS[seasonId].playOfTheWeek;
 const gallery = GALLERY.filter(g => g.photo || ytId(g.video)).map(g => ({ isVideo: !!g.video, video: g.video, photo: g.photo, title: g.title, kind: g.video ? 'Video coming soon' : 'Photo coming soon', ring: g.video ? '#ffd23f' : '#ff2e93' }));
 const render = {
   tourneys: () => draw('tourneys', tourneys.map((t, i) => ({ ...t, open: !!openTimes[i], canOpen: !!t.days || t.state === 'next' }))),
@@ -451,13 +465,14 @@ const actions = {
   times: i => { openTimes[i] = !openTimes[i]; refresh('tourneys', i); },
   flip: i => { flipped[i] = !flipped[i]; refresh('players', i); },
   open: (i, b) => openView(gallery, i, b),
+  play: (i, b) => openView([{ ...PLAY, title: PLAY.name + ': ' + PLAY.what }], 0, b),
   clip: (i, b) => openView(MOMENTS[moment].clips.map(c => ({ ...c, title: c.name + ': ' + c.what, kind: 'Clip coming soon' })), i, b),
   moment: i => { moment = i; drawMoments(); $('list-motabs').children[i].focus({ preventScroll: true }); },
   prevG: () => showBig(big - 1), nextG: () => showBig(big + 1), closeG: closeBig
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-do]'); if (b) actions[b.dataset.do](Number(b.dataset.i), b); });
 document.addEventListener('keydown', e => { if ($('viewer').hidden) return; if (e.key === 'Escape') closeBig(); if (e.key === 'ArrowLeft') showBig(big - 1); if (e.key === 'ArrowRight') showBig(big + 1); });
-if (MOMENTS.length) drawMoments(); else $('moments').hidden = true; if (SPOTLIGHT) draw('spotlight', [SPOTLIGHT]); else $('spotlight').hidden = true; draw('gallery', gallery); render.tourneys();
+if (PLAY && ytId(PLAY.video) && !isPast) draw('play', [PLAY]); else $('play').hidden = true; if (MOMENTS.length) drawMoments(); else $('moments').hidden = true; if (SPOTLIGHT) draw('spotlight', [SPOTLIGHT]); else $('spotlight').hidden = true; draw('gallery', gallery); render.tourneys();
 render.updates(); render.players();
 // Queens of the Month: shows this month's girls, or the latest month that has any. Hidden until there are some.
 const queenMonth = isPast ? undefined : Object.keys(SEASONS[seasonId].queens || {}).filter(k => k <= now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') && SEASONS[seasonId].queens[k].length).sort().pop();
