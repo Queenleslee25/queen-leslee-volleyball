@@ -41,8 +41,8 @@ SEASONS['2026-27'] = {
     player: { award: 'Court Queen Award', about: 'The player who showed the most effort and improvement this week.', week: 'DATE TBA', num: '', name: 'Winner coming soon', photo: '', why: '' },
     shoutouts: [
       { award: "Heart & Hustle Award", about: "Celebrates the player with a great attitude who gives 100% every time she steps on the court.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Queen of the Net Award", about: "Celebrates the player who dominated with spikes and blocks.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Queen of the Dig Award", about: "Celebrates the player who was outstanding at passing and defending spikes and covering blocks.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Power Player Award", about: "Celebrates the player who dominated with spikes and blocks.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Dig Diva Award", about: "Celebrates the player who was outstanding at passing and defending spikes and covering blocks.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Loud & Proud Award", about: "Recognizes the player who communicates each play and supports their teammates on and off the court.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Pride & Passion Award", about: "Coach's award for the player who stood out as a leader in sportsmanship.", name: 'Winner coming soon', photo: '', why: '' }
     ],
