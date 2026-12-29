@@ -84,7 +84,12 @@ h2{line-height:1.12!important}
 .clips b{display:block;font:600 20px/1.3 Oswald,sans-serif}
 .clips span{font-size:15px;line-height:1.4;color:#dfe5f5}
 #big-kind iframe{width:100%;height:100%;border:0;border-radius:8px}
-#big-kind img{width:100%;height:100%;object-fit:contain}
+#big-kind video{display:block;width:100%;max-height:72vh;border-radius:8px}.gplay{position:relative;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#0d1b3ecc}
+#big-kind img{display:block;max-width:100%;max-height:72vh;border-radius:8px}
+.gtile{padding:0;border:0;background:transparent;text-align:left;display:flex;flex-direction:column;gap:8px;color:#fff;cursor:pointer}.gtile>span{font-weight:600;font-size:15px}
+.gpic{position:relative;width:100%;aspect-ratio:16/10;box-sizing:border-box;border:3px solid;border-radius:12px;overflow:hidden;display:grid;place-items:center;background:#18295a center/cover}
+.gpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (min-width:640px){.gbig{grid-column:span 2;grid-row:span 2}}.gbig .gpic{aspect-ratio:4/3}
 .count{max-width:1120px;margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
 #count-num{margin:0;font:700 clamp(44px,8vw,68px)/1 Oswald,sans-serif;text-transform:uppercase}
 .cal{display:block;min-height:36px;padding:8px 0 4px;border:0;background:none;color:#c4006a;font-size:14px;font-weight:700;text-align:left;text-decoration:underline}
@@ -239,7 +244,7 @@ tr.done td{color:#626b82!important;font-weight:400!important}
 
 <section id="spotlight" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 16px; scroll-margin-top: 80px">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #c4006a">CELEBRATING OUR GIRLS</p>
-<h2 style="margin: 0 0 20px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Team spotlight</h2>
+<h2 style="margin: 0 0 20px; font-family: Oswald, sans-serif; font-size: 40px; text-transform: uppercase">Crowning Moments</h2>
 <div class="spot" id="list-spotlight"></div>
 </section>
 
@@ -388,15 +393,7 @@ ${birthdayCard(s.birthdays)}${s.recap ? `<div class="recap"><p class="lab">TOURN
 <div class="awards">${s.shoutouts.map(x => `<div class="shout"><div class="spic">${x.photo ? `<img src="${esc(x.photo)}" alt="${esc(x.name)}">` : 'Player photo'}</div><div><p class="aw">${esc(x.award)}</p><p class="ab">${esc(x.about)}</p><p class="nm">${esc(x.name)}</p>${x.why ? `<p class="why">${esc(x.why)}</p>` : ""}</div></div>`).join('')}</div>`,
 past: (p, i) => `<a href="?season=${esc(p.id)}" style="display: flex; flex-direction: column; gap: 6px; background: #0d1b3e; color: #ffffff; text-decoration: none; border-radius: 12px; border-top: 6px solid #ff2e93; padding: 22px"><span style="font-family: Oswald, sans-serif; font-size: 30px; color: #ffd23f">${esc(p.label)}</span><span>${esc(p.team)} · ${p.tournaments.length} tournaments</span><span style="font-weight: 700; text-decoration: underline">See the team, photos, videos and schedule</span></a>`,
 updates: (u, i) => `<article class="side-week"><div class="side-top"><p class="nm">${esc(u.week)}</p><button type="button" data-do="toggle" data-i="${i}" aria-expanded="${esc(u.expanded)}">${esc(u.label)}</button></div>${u.open ? `<div class="side-notes">${[['What we accomplished', u.accomplished, '#ffd23f'], ["What we're working on", u.workingOn, '#ff2e93'], ['Homework for the girls', u.homework, '#0d1b3e']].map(([t, list, c]) => `<div style="border-top-color:${c}"><h3>${t}</h3><ul>${list.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><div class="side-fun"><div class="motiv"><h3>Weekly motivation</h3><p>${esc(u.motivation)}</p></div><div class="funny"><h3>Funny moment of the week</h3><p>${esc(u.funny)}</p></div></div>${u.note ? `<p class="side-note">${esc(u.note)}</p>` : ''}` : ''}</article>`,
-gallery: (g, i) => `<button type="button" data-do="open" data-i="${i}" style="padding: 0; border: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 8px; color: #ffffff">
-<div style="width: 100%; aspect-ratio: 16 / 10; border-radius: 12px; border: 3px solid ${esc(g.ring)}; box-sizing: border-box; background: #18295a; color: #ffffff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 14px">
-${g.isVideo?`
-<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M10 8l6 4-6 4z"></path></svg>
-`:""}
-<span>${esc(g.kind)}</span>
-</div>
-<span style="font-weight: 600; font-size: 15px">${esc(g.title)}</span>
-</button>`,
+gallery: (g, i) => `<button type="button" class="gtile${g.big ? ' gbig' : ''}" data-do="open" data-i="${i}"><div class="gpic" style="border-color:${esc(g.ring)}${ytId(g.video) ? `;background-image:url(https://i.ytimg.com/vi/${ytId(g.video)}/hqdefault.jpg)` : ''}">${g.photo ? `<img src="${esc(g.photo)}" alt="" loading="lazy" style="object-position:${esc(g.focus || 'center')}${g.whole ? ';object-fit:contain' : ''}">${g.clip ? `<span class="gplay">${play}</span>` : ''}` : play}</div><span>${esc(g.title)}</span></button>`,
 players: (p, i) => `<button type="button" data-do="flip" data-i="${i}" aria-pressed="${esc(p.pressed)}" aria-label="${esc(p.aria)}" style="padding: 8px; border: 0; border-radius: 16px; background: #ff2e93; text-align: left; color: #ffffff">
 <div style="background: #0d1b3e; border-radius: 10px; overflow: hidden; min-height: 440px; display: flex; flex-direction: column">
 ${p.front?`
@@ -429,7 +426,7 @@ let openUpdate = 0, big = null, lastFocus = null;
 const flipped = {};
 const draw = (name, rows) => { $('list-' + name).innerHTML = rows.map(templates[name]).join(''); };
 const PLAY = SEASONS[seasonId].playOfTheWeek;
-const gallery = GALLERY.filter(g => g.photo || ytId(g.video)).map(g => ({ isVideo: !!g.video, video: g.video, photo: g.photo, title: g.title, kind: g.video ? 'Video coming soon' : 'Photo coming soon', ring: g.video ? '#ffd23f' : '#ff2e93' }));
+const gallery = GALLERY.filter(g => g.photo || g.clip || ytId(g.video)).map(g => ({ isVideo: !!g.video, video: g.video, photo: g.photo, title: g.title, big: g.big, focus: g.focus, whole: g.whole, clip: g.clip, kind: g.video ? 'Video coming soon' : 'Photo coming soon', ring: g.video || g.clip ? '#ffd23f' : '#ff2e93' }));
 const render = {
   tourneys: () => draw('tourneys', tourneys.map((t, i) => ({ ...t, open: !!openTimes[i], canOpen: !!t.days || t.state === 'next' }))),
   updates: () => draw('updates', UPDATES.map((u, i) => ({ ...u, open: openUpdate === i, expanded: openUpdate === i, label: openUpdate === i ? 'Close' : 'Open' }))),
@@ -439,7 +436,8 @@ const render = {
 const showBig = i => {
   big = (i + viewList.length) % viewList.length;
   const v = viewList[big], id = ytId(v.video), box = $('big-kind');
-  box.innerHTML = id ? `<iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : v.photo ? `<img src="${esc(v.photo)}" alt="${esc(v.title)}">` : esc(v.kind);
+  box.innerHTML = id ? `<iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : v.clip ? `<video src="${esc(v.clip)}" poster="${esc(v.photo)}" controls playsinline autoplay></video>` : v.photo ? `<img src="${esc(v.photo)}" alt="${esc(v.title)}">` : esc(v.kind);
+  box.style.aspectRatio = v.photo && !id ? 'auto' : '16 / 9';
   box.style.borderColor = v.ring || '#ffd23f'; $('big-title').textContent = v.title; $('viewer').hidden = false;
 };
 const openView = (list, i, b) => { viewList = list; lastFocus = b; showBig(i); document.querySelector('[data-do="closeG"]').focus(); };

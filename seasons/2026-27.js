@@ -42,13 +42,14 @@ SEASONS['2026-27'] = {
   // Shown near the top of the page. For a photo, put the file name between the marks, like 'photos/week1.jpg'.
   spotlight: {
     // about: what the award is for (stays the same). name, photo and why: this week's winner.
-    player: { award: 'Court Queen Award', about: 'The player who showed the most effort and improvement this week.', week: 'DATE TBA', num: '', name: 'Winner coming soon', photo: '', why: '' },
+    player: { award: 'Court Queen', about: 'Our Player of the Week, for the most effort and improvement.', week: 'DATE TBA', num: '', name: 'Winner coming soon', photo: '', why: '' },
     shoutouts: [
-      { award: "Heart & Hustle Award", about: "Celebrates the player with a great attitude who gives 100% every time she steps on the court.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Power Player Award", about: "Celebrates the player who dominated with spikes and blocks.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Dig Diva Award", about: "Celebrates the player who was outstanding at passing and defending spikes and covering blocks.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Loud & Proud Award", about: "Recognizes the player who communicates each play and supports their teammates on and off the court.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Pride & Passion Award", about: "Coach's award for the player who stood out as a leader in sportsmanship.", name: 'Winner coming soon', photo: '', why: '' }
+      { award: "Heart & Hustle", about: "Great attitude, and 100% every time she steps on the court.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Power Player", about: "She ruled the net with big hits and blocks.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Dig Diva", about: "Nothing hits the floor! For great passing, digs and coverage.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Ace & Assist", about: "For the serves and sets that make our plays happen.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Loud & Proud", about: "She calls every play and lifts up her teammates.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Pride & Passion", about: "Coach's pick for leadership and sportsmanship.", name: 'Winner coming soon', photo: '', why: '' }
     ],
     // First names only, by month. Never add dates or ages: the site is public.
     birthdays: { January: [], February: [], March: [], April: [], May: [], June: [], July: [], August: [], September: [], October: [], November: [], December: [] }
@@ -93,7 +94,7 @@ SEASONS['2026-27'] = {
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#3', name: 'Harper P', pos: 'Middle Blocker', photo: 'images/players/harper-p.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
-    { num: '#9', name: 'Janessa', pos: 'Middle Blocker', note: '',
+    { num: '#9', name: 'Janessa', pos: 'Middle Blocker', photo: 'images/players/janessa.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#14', name: 'Kinsley', pos: 'Defensive Specialist', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
