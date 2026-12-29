@@ -4,6 +4,7 @@ SEASONS['2026-27'] = {
   label: '2026–27',
   team: '12U',
   scheduleTitle: 'OT 12 O Leslee - 2026-27',
+  updated: 'December 28', // change this date every time the site is updated
 
   // Play of the Week (Mic Drop Moment). Change it each week. Paste a YouTube link between the marks after video.
   // The section and its menu tab stay hidden until there is a link.
@@ -47,7 +48,7 @@ SEASONS['2026-27'] = {
       { award: "Heart & Hustle", about: "Great attitude, and 100% every time she steps on the court.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Power Player", about: "She ruled the net with big hits and blocks.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Dig Diva", about: "Nothing hits the floor! For great passing, digs and coverage.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Ace & Assist", about: "For the serves and sets that make our plays happen.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Aces and Assists", about: "For the serves and sets that make our plays happen.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Loud & Proud", about: "She calls every play and lifts up her teammates.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Pride & Passion", about: "Coach's pick for leadership and sportsmanship.", name: 'Winner coming soon', photo: '', why: '' }
     ],
