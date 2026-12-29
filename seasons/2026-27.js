@@ -37,12 +37,14 @@ SEASONS['2026-27'] = {
 
   // Shown near the top of the page. For a photo, put the file name between the marks, like 'photos/week1.jpg'.
   spotlight: {
-    player: { week: 'DATE TBA', num: '#00', name: 'Player name', photo: '', why: 'What she did well this week, and the extra effort she put in, will go here.' },
+    // about: what the award is for (stays the same). name, photo and why: this week's winner.
+    player: { award: 'Court Queen Award', about: 'The player who showed the most effort and improvement this week.', week: 'DATE TBA', num: '', name: 'Winner coming soon', photo: '', why: '' },
     shoutouts: [
-      { award: 'Extra effort award', name: 'Player name', photo: '', why: 'Who went above and beyond this week, and how.' },
-      { award: 'Team-first award', name: 'Player name', photo: '', why: 'Who lifted up her teammates this week.' },
-      { award: 'Loudest teammate', name: 'Player name', photo: '', why: 'Who cheered the hardest for her team this week.' },
-      { award: "Coach's pick", name: 'Player name', photo: '', why: 'Something Coach Leslee loved seeing this week.' }
+      { award: "Heart & Hustle Award", about: "Celebrates the player with a great attitude who gives 100% every time she steps on the court.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Queen of the Net Award", about: "Celebrates the player who dominated with spikes and blocks.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Queen of the Dig Award", about: "Celebrates the player who was outstanding at passing and defending spikes and covering blocks.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Loud & Proud Award", about: "Recognizes the player who communicates each play and supports their teammates on and off the court.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Pride & Passion Award", about: "Coach's award for the player who stood out as a leader in sportsmanship.", name: 'Winner coming soon', photo: '', why: '' }
     ],
     // First names only, by month. Never add dates or ages: the site is public.
     birthdays: { January: [], February: [], March: [], April: [], May: [], June: [], July: [], August: [], September: [], October: [], November: [], December: [] }
