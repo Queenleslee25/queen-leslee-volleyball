@@ -43,12 +43,12 @@ SEASONS['2026-27'] = {
   // Shown near the top of the page. For a photo, put the file name between the marks, like 'photos/week1.jpg'.
   spotlight: {
     // about: what the award is for (stays the same). name, photo and why: this week's winner.
-    player: { award: 'Court Queen', about: 'Our Player of the Week, for the most effort and improvement.', week: 'DATE TBA', num: '', name: 'Winner coming soon', photo: '', why: '' },
+    player: { award: 'Court Queen', about: 'For the player who showed the most effort and improvement this week.', week: 'DATE TBA', num: '', name: 'Winner coming soon', photo: '', why: '' },
     shoutouts: [
-      { award: "Heart & Hustle", about: "Great attitude, and 100% every time she steps on the court.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Power Player", about: "She ruled the net with big hits and blocks.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Heart & Hustle", about: "She brings a great attitude and gives 100% every time she steps on the court.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Power Player", about: "She rules the net with big spikes or blocks.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Dig Diva", about: "Nothing hits the floor! For great passing, digs and coverage.", name: 'Winner coming soon', photo: '', why: '' },
-      { award: "Aces and Assists", about: "For the serves and sets that make our plays happen.", name: 'Winner coming soon', photo: '', why: '' },
+      { award: "Aces & Assists", about: "For the serves and sets that make our plays happen.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Loud & Proud", about: "She calls every play and lifts up her teammates.", name: 'Winner coming soon', photo: '', why: '' },
       { award: "Pride & Passion", about: "Coach's pick for leadership and sportsmanship.", name: 'Winner coming soon', photo: '', why: '' }
     ],
@@ -63,7 +63,7 @@ SEASONS['2026-27'] = {
       accomplished: ['Coming soon'],
       workingOn: ['Coming soon'],
       homework: ['Coming soon'],
-      motivation: 'Coming soon',
+      motivation: 'Play with confidence, not the fear of failure.',
       funny: 'Coming soon',
       note: '' }
   ],
@@ -79,7 +79,7 @@ SEASONS['2026-27'] = {
 
   // Answers go on the back of each card. note is for her Player of the Week highlight. First names only.
   players: [
-    { num: '#11', name: 'Annabella', pos: 'Libero', note: '',
+    { num: '#11', name: 'Annabella', pos: 'Libero', photo: 'images/players/annabella.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
     { num: '#27', name: 'Ashlynn', pos: 'Defensive Specialist', photo: 'images/players/ashlynn.webp', note: '',
       dessert: '', talent: '', song: '', neverWithout: '', birdOrOwl: '', gameDaySong: '' },
